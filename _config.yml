@@ -1,0 +1,20 @@
+title: Portfolio
+lang: fr
+baseurl: /portfolio
+url: "https://COMPTE.github.io"
+
+collections:
+  travaux:
+    output: false
+
+exclude:
+  - docs
+  - tests
+  - scripts
+  - package.json
+  - package-lock.json
+  - README.md
+  - node_modules
+  - vendor
+  - Gemfile
+  - Gemfile.lock

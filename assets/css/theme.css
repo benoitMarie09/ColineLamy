@@ -1,0 +1,16 @@
+:root {
+  --couleur-fond: #fbf7f2;
+  --couleur-surface: #ffffff;
+  --couleur-texte: #3a3346;
+  --couleur-texte-doux: #6f6880;
+  --couleur-primaire: #8b6fc6;
+  --couleur-secondaire: #8fb996;
+  --couleur-accent: #f2a65a;
+  --rayon: 22px;
+  --rayon-petit: 12px;
+  --ombre: 0 6px 24px rgb(58 51 70 / 0.08);
+  --police-titres: ui-rounded, "SF Pro Rounded", "Nunito", system-ui, sans-serif;
+  --police-texte: ui-rounded, "Nunito", system-ui, sans-serif;
+  --largeur-max: 1200px;
+  --espace: 1.5rem;
+}

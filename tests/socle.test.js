@@ -1,0 +1,22 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { lire } from './outils.js';
+
+test('accueil lie le thème sous le baseurl', () => {
+  const html = lire('index.html');
+  assert.match(html, /href="\/portfolio\/assets\/css\/theme\.css"/);
+  assert.match(html, /href="\/portfolio\/assets\/css\/style\.css"/);
+  assert.match(html, /<html lang="fr">/);
+});
+
+test('en-tête affiche le nom et la navigation', () => {
+  const html = lire('index.html');
+  assert.match(html, /href="\/portfolio\/a-propos\/"/);
+  assert.match(html, /href="\/portfolio\/contact\/"/);
+});
+
+test('les fichiers techniques ne sont pas publiés', () => {
+  assert.throws(() => lire('Gemfile'));
+  assert.throws(() => lire('Gemfile.lock'));
+  assert.throws(() => lire('package.json'));
+});
