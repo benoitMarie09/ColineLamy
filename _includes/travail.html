@@ -22,7 +22,7 @@
       <img src="{{ image | relative_url }}" alt="{{ titre }} — image {{ forloop.index }}/{{ nb }}">
     {% endfor %}
     <div class="travail__infos">
-      <h2>{{ titre }}</h2>
+      <h2 id="visionneuse-titre">{{ titre }}</h2>
       {% if meta != "" %}<p class="travail__meta">{{ meta }}</p>{% endif %}
       {% if t.description and t.description != "" %}<p class="travail__description">{{ t.description | escape | newline_to_br }}</p>{% endif %}
     </div>
