@@ -437,3 +437,22 @@ img {
 .travail__etude dd {
   margin: 0;
 }
+
+.accueil__accroche {
+  max-width: 46ch;
+  margin-inline: auto;
+}
+
+.accueil__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: calc(var(--espace) * 1.25);
+}
+
+.bouton--contour {
+  background: transparent;
+  border: 2px solid var(--couleur-primaire);
+  color: var(--couleur-texte);
+}

@@ -1,16 +1,23 @@
 ---
 layout: defaut
 ---
+{% assign site_data = site.data.site %}
 <section class="accueil">
-  <h1 class="accueil__nom">{{ site.data.site.nom | escape }}</h1>
-  <p class="accueil__accroche">{{ site.data.site.accroche | escape }}</p>
+  <h1 class="accueil__nom">{{ site_data.nom | escape }}</h1>
+  <p class="accueil__accroche">{{ site_data.accroche | escape }}</p>
+  <div class="accueil__actions">
+    <a class="bouton" href="{{ '/contact/' | relative_url }}">Me contacter</a>
+    {% if site_data.cv and site_data.cv != "" %}
+      <a class="bouton bouton--contour" href="{{ site_data.cv | relative_url }}" download>Télécharger mon CV</a>
+    {% endif %}
+  </div>
 </section>
 
-{% assign cles = "dessin,illustration,communication" | split: "," %}
-{% assign teintes = "primaire,secondaire,accent" | split: "," %}
+{% assign cles = "communication,illustration,dessin" | split: "," %}
+{% assign teintes = "accent,secondaire,primaire" | split: "," %}
 <div class="categories">
   {% for cle in cles %}
-    {% assign categorie = site.data.site.categories[cle] %}
+    {% assign categorie = site_data.categories[cle] %}
     <a class="categorie-carte" style="--teinte: var(--couleur-{{ teintes[forloop.index0] }})" href="{{ '/' | append: cle | append: '/' | relative_url }}">
       {% if categorie.couverture and categorie.couverture != "" %}<img src="{{ categorie.couverture | relative_url }}" alt="">{% endif %}
       <span class="categorie-carte__texte">
