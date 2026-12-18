@@ -1,17 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
   <defs>
-    <linearGradient id="fond" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#32272c"/>
-      <stop offset="1" stop-color="#594339"/>
+    <linearGradient id="fond" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#433432"/>
+      <stop offset="1" stop-color="#2d242b"/>
     </linearGradient>
-    <radialGradient id="lueur1"><stop offset="0" stop-color="#f5b26b" stop-opacity="0.75"/><stop offset="1" stop-color="#f5b26b" stop-opacity="0"/></radialGradient>
-    <radialGradient id="lueur2"><stop offset="0" stop-color="#b69cf0" stop-opacity="0.4"/><stop offset="1" stop-color="#b69cf0" stop-opacity="0"/></radialGradient>
+    <filter id="flou" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="81"/></filter>
   </defs>
   <rect width="1200" height="900" fill="url(#fond)"/>
-  <circle cx="345" cy="203" r="495" fill="url(#lueur1)"/>
-  <circle cx="926" cy="690" r="405" fill="url(#lueur2)"/>
-  <circle cx="469" cy="361" r="221" fill="none" stroke="#f3eef8" stroke-opacity="0.35" stroke-width="5.4"/>
-  <circle cx="96" cy="81" r="8.1" fill="#f5b26b" fill-opacity="0.90"/><circle cx="136" cy="81" r="8.1" fill="#f5b26b" fill-opacity="0.75"/><circle cx="177" cy="81" r="8.1" fill="#f5b26b" fill-opacity="0.60"/><circle cx="218" cy="81" r="8.1" fill="#f5b26b" fill-opacity="0.45"/><circle cx="258" cy="81" r="8.1" fill="#f5b26b" fill-opacity="0.30"/>
-  <text x="96" y="756" font-family="Outfit, system-ui, sans-serif" font-size="32" letter-spacing="7.2" fill="#f5b26b">EXEMPLE</text>
-  <text x="96" y="828" font-family="Outfit, system-ui, sans-serif" font-size="72" font-weight="600" fill="#f3eef8">En situation</text>
+  <g filter="url(#flou)"><ellipse cx="189" cy="330" rx="377" ry="191" fill="#f5b26b" fill-opacity="0.36"/><ellipse cx="908" cy="616" rx="304" ry="283" fill="#e8a9c4" fill-opacity="0.46"/><ellipse cx="624" cy="170" rx="290" ry="227" fill="#b69cf0" fill-opacity="0.28"/><ellipse cx="144" cy="660" rx="247" ry="275" fill="#f5b26b" fill-opacity="0.32"/><ellipse cx="882" cy="593" rx="372" ry="263" fill="#e8a9c4" fill-opacity="0.35"/></g>
+  <path d="M0 631 C 360 580, 720 681, 1200 606 L 1200 900 L 0 900 Z" fill="#f5b26b" fill-opacity="0.12"/>
+  <text x="72" y="846" font-family="Outfit, system-ui, sans-serif" font-size="29" fill="#f3eef8" fill-opacity="0.6">Exemple · En situation</text>
 </svg>

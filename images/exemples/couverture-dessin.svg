@@ -1,16 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
   <defs>
-    <linearGradient id="fond" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#2b2539"/>
-      <stop offset="1" stop-color="#473d5e"/>
+    <linearGradient id="fond" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#38304a"/>
+      <stop offset="1" stop-color="#282335"/>
     </linearGradient>
-    <radialGradient id="lueur1"><stop offset="0" stop-color="#b69cf0" stop-opacity="0.75"/><stop offset="1" stop-color="#b69cf0" stop-opacity="0"/></radialGradient>
-    <radialGradient id="lueur2"><stop offset="0" stop-color="#f5b26b" stop-opacity="0.4"/><stop offset="1" stop-color="#f5b26b" stop-opacity="0"/></radialGradient>
+    <filter id="flou" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="72"/></filter>
   </defs>
   <rect width="800" height="1000" fill="url(#fond)"/>
-  <circle cx="274" cy="368" r="440" fill="url(#lueur1)"/>
-  <circle cx="317" cy="792" r="360" fill="url(#lueur2)"/>
-  <circle cx="450" cy="279" r="145" fill="none" stroke="#f3eef8" stroke-opacity="0.35" stroke-width="4.8"/>
-  <circle cx="64" cy="90" r="7.2" fill="#b69cf0" fill-opacity="0.90"/><circle cx="100" cy="90" r="7.2" fill="#b69cf0" fill-opacity="0.75"/><circle cx="136" cy="90" r="7.2" fill="#b69cf0" fill-opacity="0.60"/><circle cx="172" cy="90" r="7.2" fill="#b69cf0" fill-opacity="0.45"/><circle cx="208" cy="90" r="7.2" fill="#b69cf0" fill-opacity="0.30"/>
-  <text x="64" y="872" font-family="Outfit, system-ui, sans-serif" font-size="28" letter-spacing="6.4" fill="#b69cf0">EXEMPLE</text>
+  <g filter="url(#flou)"><ellipse cx="479" cy="582" rx="308" ry="250" fill="#b69cf0" fill-opacity="0.44"/><ellipse cx="670" cy="119" rx="263" ry="250" fill="#e8a9c4" fill-opacity="0.42"/><ellipse cx="657" cy="174" rx="264" ry="172" fill="#a9c1ea" fill-opacity="0.40"/><ellipse cx="447" cy="109" rx="229" ry="175" fill="#b69cf0" fill-opacity="0.48"/><ellipse cx="570" cy="204" rx="308" ry="160" fill="#e8a9c4" fill-opacity="0.42"/></g>
+  <path d="M0 713 C 240 673, 480 753, 800 693 L 800 1000 L 0 1000 Z" fill="#b69cf0" fill-opacity="0.12"/>
+  <text x="48" y="952" font-family="Outfit, system-ui, sans-serif" font-size="26" fill="#f3eef8" fill-opacity="0.6">Exemple</text>
 </svg>

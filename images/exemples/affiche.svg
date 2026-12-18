@@ -1,17 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="1130" viewBox="0 0 800 1130">
   <defs>
-    <linearGradient id="fond" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#32272c"/>
-      <stop offset="1" stop-color="#594339"/>
+    <linearGradient id="fond" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#433432"/>
+      <stop offset="1" stop-color="#2d242b"/>
     </linearGradient>
-    <radialGradient id="lueur1"><stop offset="0" stop-color="#f5b26b" stop-opacity="0.75"/><stop offset="1" stop-color="#f5b26b" stop-opacity="0"/></radialGradient>
-    <radialGradient id="lueur2"><stop offset="0" stop-color="#b69cf0" stop-opacity="0.4"/><stop offset="1" stop-color="#b69cf0" stop-opacity="0"/></radialGradient>
+    <filter id="flou" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="72"/></filter>
   </defs>
   <rect width="800" height="1130" fill="url(#fond)"/>
-  <circle cx="294" cy="396" r="440" fill="url(#lueur1)"/>
-  <circle cx="441" cy="830" r="360" fill="url(#lueur2)"/>
-  <circle cx="435" cy="530" r="194" fill="none" stroke="#f3eef8" stroke-opacity="0.35" stroke-width="4.8"/>
-  <circle cx="64" cy="102" r="7.2" fill="#f5b26b" fill-opacity="0.90"/><circle cx="100" cy="102" r="7.2" fill="#f5b26b" fill-opacity="0.75"/><circle cx="136" cy="102" r="7.2" fill="#f5b26b" fill-opacity="0.60"/><circle cx="172" cy="102" r="7.2" fill="#f5b26b" fill-opacity="0.45"/><circle cx="208" cy="102" r="7.2" fill="#f5b26b" fill-opacity="0.30"/>
-  <text x="64" y="1002" font-family="Outfit, system-ui, sans-serif" font-size="28" letter-spacing="6.4" fill="#f5b26b">EXEMPLE</text>
-  <text x="64" y="1066" font-family="Outfit, system-ui, sans-serif" font-size="64" font-weight="600" fill="#f3eef8">Affiche</text>
+  <g filter="url(#flou)"><ellipse cx="653" cy="258" rx="215" ry="157" fill="#f5b26b" fill-opacity="0.45"/><ellipse cx="629" cy="841" rx="292" ry="216" fill="#e8a9c4" fill-opacity="0.43"/><ellipse cx="389" cy="515" rx="220" ry="149" fill="#b69cf0" fill-opacity="0.47"/><ellipse cx="593" cy="822" rx="301" ry="210" fill="#f5b26b" fill-opacity="0.32"/><ellipse cx="636" cy="502" rx="318" ry="231" fill="#e8a9c4" fill-opacity="0.45"/></g>
+  <path d="M0 862 C 240 781, 480 944, 800 822 L 800 1130 L 0 1130 Z" fill="#f5b26b" fill-opacity="0.12"/>
+  <text x="48" y="1082" font-family="Outfit, system-ui, sans-serif" font-size="26" fill="#f3eef8" fill-opacity="0.6">Exemple · Affiche</text>
 </svg>

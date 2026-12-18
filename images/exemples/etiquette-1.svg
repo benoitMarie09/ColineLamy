@@ -1,17 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
   <defs>
-    <linearGradient id="fond" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#32272c"/>
-      <stop offset="1" stop-color="#594339"/>
+    <linearGradient id="fond" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#433432"/>
+      <stop offset="1" stop-color="#2d242b"/>
     </linearGradient>
-    <radialGradient id="lueur1"><stop offset="0" stop-color="#f5b26b" stop-opacity="0.75"/><stop offset="1" stop-color="#f5b26b" stop-opacity="0"/></radialGradient>
-    <radialGradient id="lueur2"><stop offset="0" stop-color="#b69cf0" stop-opacity="0.4"/><stop offset="1" stop-color="#b69cf0" stop-opacity="0"/></radialGradient>
+    <filter id="flou" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="90"/></filter>
   </defs>
   <rect width="1000" height="1000" fill="url(#fond)"/>
-  <circle cx="363" cy="367" r="550" fill="url(#lueur1)"/>
-  <circle cx="667" cy="933" r="450" fill="url(#lueur2)"/>
-  <circle cx="435" cy="490" r="225" fill="none" stroke="#f3eef8" stroke-opacity="0.35" stroke-width="6.0"/>
-  <circle cx="80" cy="90" r="9.0" fill="#f5b26b" fill-opacity="0.90"/><circle cx="125" cy="90" r="9.0" fill="#f5b26b" fill-opacity="0.75"/><circle cx="170" cy="90" r="9.0" fill="#f5b26b" fill-opacity="0.60"/><circle cx="215" cy="90" r="9.0" fill="#f5b26b" fill-opacity="0.45"/><circle cx="260" cy="90" r="9.0" fill="#f5b26b" fill-opacity="0.30"/>
-  <text x="80" y="840" font-family="Outfit, system-ui, sans-serif" font-size="35" letter-spacing="8.0" fill="#f5b26b">EXEMPLE</text>
-  <text x="80" y="920" font-family="Outfit, system-ui, sans-serif" font-size="80" font-weight="600" fill="#f3eef8">Étiquette</text>
+  <g filter="url(#flou)"><ellipse cx="558" cy="476" rx="328" ry="270" fill="#f5b26b" fill-opacity="0.38"/><ellipse cx="478" cy="202" rx="273" ry="268" fill="#e8a9c4" fill-opacity="0.30"/><ellipse cx="641" cy="450" rx="311" ry="287" fill="#b69cf0" fill-opacity="0.37"/><ellipse cx="434" cy="620" rx="331" ry="252" fill="#f5b26b" fill-opacity="0.28"/><ellipse cx="603" cy="296" rx="280" ry="269" fill="#e8a9c4" fill-opacity="0.37"/></g>
+  <path d="M0 724 C 300 668, 600 781, 1000 696 L 1000 1000 L 0 1000 Z" fill="#f5b26b" fill-opacity="0.12"/>
+  <text x="60" y="940" font-family="Outfit, system-ui, sans-serif" font-size="32" fill="#f3eef8" fill-opacity="0.6">Exemple · Étiquette</text>
 </svg>
