@@ -223,7 +223,7 @@ img {
   padding: 0.15rem 0.7rem;
   border-radius: var(--rayon-pilule);
   background: var(--couleur-accent);
-  color: var(--couleur-texte);
+  color: var(--couleur-sur-couleur);
   font-size: 0.85rem;
   font-weight: 600;
 }
@@ -251,8 +251,8 @@ img {
 }
 
 .visionneuse::backdrop {
-  background: var(--couleur-texte);
-  opacity: 0.6;
+  background: var(--couleur-fond);
+  opacity: 0.85;
 }
 
 .visionneuse button {
@@ -269,7 +269,7 @@ img {
 
 .visionneuse button:hover {
   background: var(--couleur-primaire);
-  color: var(--couleur-surface);
+  color: var(--couleur-sur-couleur);
 }
 
 .visionneuse button[hidden] {
@@ -335,7 +335,7 @@ img {
   padding: 0.7rem 1.5rem;
   border-radius: var(--rayon-pilule);
   background: var(--couleur-primaire);
-  color: var(--couleur-surface);
+  color: var(--couleur-sur-couleur);
   font-weight: 600;
   text-decoration: none;
   transition: background 0.2s ease;
@@ -343,7 +343,7 @@ img {
 
 .bouton:hover {
   background: var(--couleur-secondaire);
-  color: var(--couleur-texte);
+  color: var(--couleur-sur-couleur);
 }
 
 .a-propos {
@@ -391,7 +391,7 @@ img {
 
 .reseau:hover {
   background: var(--couleur-secondaire);
-  color: var(--couleur-texte);
+  color: var(--couleur-sur-couleur);
 }
 
 @media (max-width: 700px) {
