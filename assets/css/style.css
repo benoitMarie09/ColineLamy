@@ -82,3 +82,73 @@ img {
   font-size: 0.9rem;
   text-align: center;
 }
+
+.accueil {
+  text-align: center;
+  padding-block: calc(var(--espace) * 2);
+}
+
+.accueil__nom {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 3.25rem);
+}
+
+.accueil__accroche {
+  margin: 0.5rem 0 0;
+  color: var(--couleur-texte-doux);
+  font-size: 1.15rem;
+}
+
+.categories {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--espace);
+  padding-bottom: calc(var(--espace) * 2);
+}
+
+.categorie-carte {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--couleur-surface);
+  border-radius: var(--rayon);
+  border-bottom: 6px solid var(--teinte);
+  box-shadow: var(--ombre);
+  color: var(--couleur-texte);
+  text-decoration: none;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.categorie-carte:hover {
+  transform: translateY(-6px);
+}
+
+.categorie-carte img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+
+.categorie-carte__texte {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: var(--espace);
+}
+
+.categorie-carte__titre {
+  font-family: var(--police-titres);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--teinte);
+}
+
+.categorie-carte__phrase {
+  color: var(--couleur-texte-doux);
+}
+
+@media (max-width: 700px) {
+  .categories {
+    grid-template-columns: 1fr;
+  }
+}

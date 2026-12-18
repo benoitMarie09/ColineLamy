@@ -1,4 +1,22 @@
 ---
 layout: defaut
 ---
-<h1>{{ site.data.site.nom }}</h1>
+<section class="accueil">
+  <h1 class="accueil__nom">{{ site.data.site.nom }}</h1>
+  <p class="accueil__accroche">{{ site.data.site.accroche }}</p>
+</section>
+
+{% assign cles = "dessin,illustration,communication" | split: "," %}
+{% assign teintes = "primaire,secondaire,accent" | split: "," %}
+<div class="categories">
+  {% for cle in cles %}
+    {% assign categorie = site.data.site.categories[cle] %}
+    <a class="categorie-carte" style="--teinte: var(--couleur-{{ teintes[forloop.index0] }})" href="{{ '/' | append: cle | append: '/' | relative_url }}">
+      <img src="{{ categorie.couverture | relative_url }}" alt="">
+      <span class="categorie-carte__texte">
+        <span class="categorie-carte__titre">{{ categorie.titre }}</span>
+        <span class="categorie-carte__phrase">{{ categorie.phrase }}</span>
+      </span>
+    </a>
+  {% endfor %}
+</div>

@@ -1,1 +1,22 @@
 nom: "Prénom Nom (exemple)"
+accroche: "Dessin · Illustration · Graphisme"
+categories:
+  dessin:
+    titre: "Dessin"
+    phrase: "Tableaux"
+    couverture: "/images/exemples/couverture-dessin.svg"
+  illustration:
+    titre: "Illustration"
+    phrase: "Livres jeunesse, affiches"
+    couverture: "/images/exemples/couverture-illustration.svg"
+  communication:
+    titre: "Communication"
+    phrase: "Affiches, étiquettes, création digitale"
+    couverture: "/images/exemples/couverture-communication.svg"
+presentation: "Texte de présentation d'exemple."
+photo: ""
+cv: ""
+email: "exemple@example.com"
+reseaux:
+  - libelle: "Instagram"
+    url: "https://instagram.com/exemple"
