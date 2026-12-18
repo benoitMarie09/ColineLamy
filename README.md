@@ -115,13 +115,14 @@ un seul fichier : `assets/css/theme.css`.
 
 | Variable | Rôle |
 |---|---|
-| `--couleur-fond` | Fond des pages |
+| `--couleur-fond` | Fond des pages (aubergine sombre) |
 | `--couleur-surface` | Fond des cartes, de la visionneuse |
-| `--couleur-texte` | Texte principal |
+| `--couleur-texte` | Texte principal (clair) |
 | `--couleur-texte-doux` | Texte secondaire (phrases, informations) |
 | `--couleur-primaire` | Violet : titres, boutons, liens |
 | `--couleur-secondaire` | Vert : carte Illustration, réseaux, survol des boutons |
 | `--couleur-accent` | Orange : carte Communication, pastille « N images » |
+| `--couleur-sur-couleur` | Texte posé sur le violet, le vert ou l'orange |
 | `--rayon` | Arrondi des grandes cartes |
 | `--rayon-petit` | Arrondi des images |
 | `--rayon-pilule` | Arrondi des boutons et pastilles (`999px` = bords entièrement ronds) |
@@ -131,38 +132,45 @@ un seul fichier : `assets/css/theme.css`.
 | `--largeur-max` | Largeur maximale du contenu |
 | `--espace` | Espacement de base |
 
-Une couleur s'écrit au format hexadécimal, par exemple `#8b6fc6`.
+Une couleur s'écrit au format hexadécimal, par exemple `#b69cf0`.
 
 Les couleurs doivent rester assez contrastées pour que le texte soit
-lisible : le texte blanc des boutons sur `--couleur-primaire`, et le texte
-foncé sur `--couleur-secondaire` et `--couleur-accent`. Un vérificateur
-en ligne comme <https://webaim.org/resources/contrastchecker/> permet de
-contrôler un couple de couleurs. Viser au moins 4,5. La commande
-`npm test` le vérifie aussi.
+lisible : `--couleur-texte` sur `--couleur-fond`, et
+`--couleur-sur-couleur` sur le violet, le vert et l'orange. Un
+vérificateur en ligne comme <https://webaim.org/resources/contrastchecker/>
+permet de contrôler un couple de couleurs. Viser au moins 4,5. La
+commande `npm test` le vérifie aussi.
+
+Pour revenir à un fond clair, inverser la logique : fond et surfaces
+clairs, texte foncé, et retirer la ligne `color-scheme: dark;`.
 
 Le fichier se modifie directement sur GitHub : ouvrir le fichier, cliquer
 sur le crayon, puis **Commit changes**.
 
-### Ajouter une police
+### Changer de police
 
-Par défaut, le site utilise une police arrondie du système. Pour en
-utiliser une autre, par exemple Nunito, téléchargée en `.woff2` depuis
-<https://fonts.google.com> :
+Le site utilise la police **Outfit**, hébergée dans `assets/fonts/`
+(licence libre, voir `assets/fonts/OFL.txt`). Pour en utiliser une autre,
+téléchargée au format `.woff2` (par exemple depuis <https://fontsource.org>) :
 
 1. Placer le fichier dans `assets/fonts/`, par exemple
-   `assets/fonts/nunito.woff2`.
-2. Ajouter en haut de `assets/css/theme.css` :
+   `assets/fonts/manrope.woff2`.
+2. Dans `assets/css/theme.css`, adapter le bloc `@font-face` :
 
    ```css
    @font-face {
-     font-family: "Nunito";
-     src: url("../fonts/nunito.woff2") format("woff2");
-     font-weight: 200 1000;
+     font-family: "Manrope";
+     src: url("../fonts/manrope.woff2") format("woff2");
+     font-weight: 200 800;
      font-display: swap;
    }
    ```
 
-3. Mettre `"Nunito"` en premier dans `--police-titres` et `--police-texte`.
+3. Remplacer `"Outfit"` par `"Manrope"` dans `--police-titres` et
+   `--police-texte`.
+
+Le test `npm test` vérifie la présence de la police Outfit : l'adapter
+en cas de changement.
 
 ## 8. Prévisualiser en local (facultatif)
 
