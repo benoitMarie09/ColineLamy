@@ -1,0 +1,145 @@
+media:
+  input: images
+  output: /images
+
+content:
+  - name: travaux
+    label: Travaux
+    type: collection
+    path: _travaux
+    filename: '{primary}.md'
+    view:
+      fields: [titre, categorie, ordre]
+      primary: titre
+      sort: [categorie, ordre, titre]
+      default:
+        sort: categorie
+        order: asc
+    fields:
+      - name: titre
+        label: Titre
+        type: string
+        required: true
+      - name: categorie
+        label: Catégorie
+        type: select
+        required: true
+        options:
+          values:
+            - { value: dessin, label: Dessin }
+            - { value: illustration, label: Illustration }
+            - { value: communication, label: Communication }
+      - name: images
+        label: Images
+        description: La première image sert de vignette.
+        type: image
+        required: true
+        options:
+          multiple: true
+          extensions: [jpg, jpeg, png, webp, gif, svg]
+      - name: description
+        label: Description
+        type: text
+      - name: annee
+        label: Année
+        type: number
+      - name: technique
+        label: Technique
+        type: string
+      - name: format
+        label: Format ou dimensions
+        type: string
+      - name: client
+        label: Client ou éditeur
+        type: string
+      - name: ordre
+        label: Ordre d'affichage
+        description: Les plus petits nombres s'affichent en premier. Sans ordre, le travail passe en dernier.
+        type: number
+
+  - name: site
+    label: Réglages du site
+    type: file
+    path: _data/site.yml
+    fields:
+      - name: nom
+        label: Nom
+        type: string
+        required: true
+      - name: accroche
+        label: Phrase d'accroche
+        type: string
+      - name: categories
+        label: Catégories de l'accueil
+        type: object
+        fields:
+          - name: dessin
+            label: Dessin
+            type: object
+            fields:
+              - name: titre
+                label: Titre
+                type: string
+                required: true
+              - name: phrase
+                label: Phrase courte
+                type: string
+              - name: couverture
+                label: Image de couverture
+                type: image
+          - name: illustration
+            label: Illustration
+            type: object
+            fields:
+              - name: titre
+                label: Titre
+                type: string
+                required: true
+              - name: phrase
+                label: Phrase courte
+                type: string
+              - name: couverture
+                label: Image de couverture
+                type: image
+          - name: communication
+            label: Communication
+            type: object
+            fields:
+              - name: titre
+                label: Titre
+                type: string
+                required: true
+              - name: phrase
+                label: Phrase courte
+                type: string
+              - name: couverture
+                label: Image de couverture
+                type: image
+      - name: presentation
+        label: Présentation (page À propos)
+        type: text
+      - name: photo
+        label: Photo
+        type: image
+      - name: cv
+        label: CV (PDF)
+        type: file
+        options:
+          extensions: [pdf]
+      - name: email
+        label: E-mail
+        type: string
+        required: true
+      - name: reseaux
+        label: Réseaux
+        type: object
+        list: true
+        fields:
+          - name: libelle
+            label: Libellé (Instagram, LinkedIn…)
+            type: string
+            required: true
+          - name: url
+            label: Adresse du profil
+            type: string
+            required: true
