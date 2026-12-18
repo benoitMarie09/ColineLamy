@@ -52,6 +52,18 @@ L'icône affichée dans l'onglet du navigateur est `favicon.svg` (et
 racine du projet. `apple-touch-icon.png` (180 × 180 px) sert quand le
 site est ajouté à l'écran d'accueil d'un téléphone. Pour les changer,
 remplacer ces trois fichiers sur GitHub en gardant les mêmes noms.
+Si vous avez un logo, déclinez-le pour ces icônes : le site sera
+reconnaissable jusque dans l'onglet.
+
+### Logo et disponibilité
+
+- **Logo** : *Réglages du site → Logo*. Il s'affiche à gauche du nom
+  dans l'en-tête. Préférer un SVG ou un PNG à fond transparent, carré.
+  Laisser vide pour n'afficher que le nom.
+- **Disponibilité** : *Réglages du site → Disponibilité*. Une phrase
+  affichée sous l'accroche, précédée d'une pastille verte, par exemple
+  « En recherche d'alternance en communication dès septembre 2027 ».
+  Laisser vide pour ne rien afficher.
 
 ## 2. Connecter Pages CMS
 
@@ -59,8 +71,8 @@ remplacer ces trois fichiers sur GitHub en gardant les mêmes noms.
 2. Autoriser l'accès au dépôt `portfolio`, puis le sélectionner.
 3. Le menu affiche deux entrées :
    - **Travaux** : la liste des œuvres ;
-   - **Réglages du site** : nom, phrase de positionnement (accroche),
-     catégories de l'accueil, présentation, photo, CV, formation,
+   - **Réglages du site** : nom, logo, phrase de positionnement
+     (accroche), disponibilité, catégories de l'accueil, présentation, photo, CV, formation,
      compétences, logiciels, e-mail, réseaux.
 
 Chaque enregistrement dans Pages CMS crée un commit sur GitHub. Le site
@@ -123,7 +135,8 @@ Le site est livré avec du contenu factice, pour voir le rendu.
 1. Dans **Travaux**, supprimer les travaux dont le titre commence par
    « Exemple — ».
 2. Dans **Réglages du site**, remplacer :
-   - le nom, l'accroche, la présentation, l'e-mail et les réseaux ;
+   - le nom, l'accroche, la disponibilité, la présentation, l'e-mail
+     et les réseaux ;
    - la formation, les compétences et les logiciels ;
    - les images de couverture des trois catégories.
 3. Supprimer les images du dossier `images/exemples/`, depuis la
