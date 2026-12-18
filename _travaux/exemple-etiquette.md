@@ -6,6 +6,7 @@ images:
   - /images/exemples/etiquette-2.svg
 description: "Projet d'exemple : identité d'étiquette pour une gamme de miels."
 annee: 2025
+technique: "Identité visuelle, packaging"
 client: "Miellerie Exemple"
 contexte: "Lancement d'une gamme de miels locaux"
 cible: "Clientèle d'épiceries fines et de marchés"

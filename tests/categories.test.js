@@ -82,3 +82,11 @@ test('pas d’étude de cas pour un travail sans ces champs', () => {
   assert.doesNotMatch(bloc('exemple-tableau-sans-ordre'), /travail__etude/);
   assert.doesNotMatch(bloc('exemple-caracteres-speciaux'), /travail__etude/);
 });
+
+test('la vignette indique client et type de projet', () => {
+  const lien = html => html.split('class="travail__lien"')[1].split('</a>')[0];
+  assert.match(lien(lire('communication/index.html')), /<span class="travail__resume">Miellerie Exemple · Identité visuelle, packaging<\/span>/);
+  assert.match(lien(lire('dessin/index.html')), /<span class="travail__resume">Galerie Exemple · Huile sur toile<\/span>/);
+  const minimal = lire('dessin/index.html').split('data-slug="exemple-tableau-sans-ordre"')[1].split('</a>')[0];
+  assert.doesNotMatch(minimal, /travail__resume/);
+});

@@ -223,6 +223,13 @@ img {
   font-weight: 500;
 }
 
+.travail__resume {
+  display: block;
+  padding-top: 0.15rem;
+  color: var(--couleur-texte-doux);
+  font-size: 0.9rem;
+}
+
 .travail__compteur {
   position: absolute;
   top: 0.6rem;

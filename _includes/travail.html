@@ -11,10 +11,18 @@
     {% assign meta = meta | append: valeur %}
   {% endif %}
 {% endfor %}
+{% assign resume = "" %}
+{% if t.client and t.client != "" %}{% assign resume = t.client | escape %}{% endif %}
+{% if t.technique and t.technique != "" %}
+  {% if resume != "" %}{% assign resume = resume | append: " · " %}{% endif %}
+  {% assign technique = t.technique | escape %}
+  {% assign resume = resume | append: technique %}
+{% endif %}
 <article class="travail" data-slug="{{ t.slug }}">
   <a class="travail__lien" href="#{{ t.slug }}">
     <img src="{{ images[0] | relative_url }}" alt="{{ titre }}" loading="lazy">
     <span class="travail__titre">{{ titre }}</span>
+    {% if resume != "" %}<span class="travail__resume">{{ resume }}</span>{% endif %}
     {% if nb > 1 %}<span class="travail__compteur">{{ nb }} images</span>{% endif %}
   </a>
   <template class="travail__contenu">
