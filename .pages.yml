@@ -52,6 +52,25 @@ content:
       - name: client
         label: Client ou éditeur
         type: string
+      - name: contexte
+        label: Contexte ou demande
+        description: Étude de cas, facultatif. Pourquoi ce projet ?
+        type: text
+      - name: cible
+        label: Cible
+        type: string
+      - name: role
+        label: Rôle
+        description: Ce que vous avez réalisé sur ce projet.
+        type: text
+      - name: outils
+        label: Outils
+        description: Un logiciel par ligne (Illustrator, Photoshop, InDesign…).
+        type: string
+        list: true
+      - name: livrables
+        label: Livrables
+        type: text
       - name: ordre
         label: Ordre d'affichage
         description: Les plus petits nombres s'affichent en premier. Sans ordre, le travail passe en dernier.

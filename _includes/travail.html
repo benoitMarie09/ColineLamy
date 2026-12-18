@@ -25,6 +25,16 @@
       <h2 id="visionneuse-titre">{{ titre }}</h2>
       {% if meta != "" %}<p class="travail__meta">{{ meta }}</p>{% endif %}
       {% if t.description and t.description != "" %}<p class="travail__description">{{ t.description | escape | newline_to_br }}</p>{% endif %}
+      {% assign outils = t.outils | join: " · " %}
+      {% capture etude %}
+          {% if t.contexte and t.contexte != "" %}<dt>Contexte</dt> <dd>{{ t.contexte | escape }}</dd>{% endif %}
+          {% if t.cible and t.cible != "" %}<dt>Cible</dt> <dd>{{ t.cible | escape }}</dd>{% endif %}
+          {% if t.role and t.role != "" %}<dt>Rôle</dt> <dd>{{ t.role | escape }}</dd>{% endif %}
+          {% if outils != "" %}<dt>Outils</dt> <dd>{{ outils | escape }}</dd>{% endif %}
+          {% if t.livrables and t.livrables != "" %}<dt>Livrables</dt> <dd>{{ t.livrables | escape }}</dd>{% endif %}
+      {% endcapture %}
+      {% assign etude = etude | strip %}
+      {% if etude != "" %}<dl class="travail__etude">{{ etude }}</dl>{% endif %}
     </div>
   </template>
 </article>

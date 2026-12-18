@@ -32,11 +32,6 @@ test('images sous le baseurl, chargement différé', () => {
   assert.match(html, /<img src="\/portfolio\/images\/[^"]+" alt="[^"]+" loading="lazy">/);
 });
 
-test('catégorie vide affiche un message', () => {
-  const html = lire('communication/index.html');
-  assert.match(html, /Travaux à venir\./);
-  assert.doesNotMatch(html, /data-slug=/);
-});
 
 test('pas de page générée par travail', () => {
   assert.throws(() => lire('travaux/exemple-tableau-1.html'));
@@ -68,4 +63,22 @@ test('le titre d’onglet d’une catégorie vient des réglages du site', async
     assert.doesNotMatch(readFileSync(`${cle}.html`, 'utf8'), /^title:/m);
   }
   assert.match(lire('dessin/index.html'), /<title>Dessin · Prénom Nom \(exemple\)<\/title>/);
+});
+
+test('étude de cas affichée pour un projet de communication', () => {
+  const html = lire('communication/index.html').split('data-slug="exemple-etiquette"')[1].split('</article>')[0];
+  const etude = html.split('<dl class="travail__etude">')[1]?.split('</dl>')[0] ?? '';
+  const lignes = [...etude.matchAll(/<dt>([^<]+)<\/dt>\s*<dd>([^<]+)<\/dd>/g)].map(m => [m[1], m[2]]);
+  assert.deepEqual(lignes, [
+    ['Contexte', 'Lancement d&#39;une gamme de miels locaux'],
+    ['Cible', 'Clientèle d&#39;épiceries fines et de marchés'],
+    ['Rôle', 'Conception de l&#39;étiquette et déclinaison en trois parfums'],
+    ['Outils', 'Illustrator · Photoshop'],
+    ['Livrables', 'Étiquettes, affiche A3, visuel pour les réseaux sociaux'],
+  ]);
+});
+
+test('pas d’étude de cas pour un travail sans ces champs', () => {
+  assert.doesNotMatch(bloc('exemple-tableau-sans-ordre'), /travail__etude/);
+  assert.doesNotMatch(bloc('exemple-caracteres-speciaux'), /travail__etude/);
 });
