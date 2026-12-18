@@ -131,6 +131,13 @@ un seul fichier : `assets/css/theme.css`.
 
 Une couleur s'écrit au format hexadécimal, par exemple `#8b6fc6`.
 
+Les couleurs doivent rester assez contrastées pour que le texte soit
+lisible : le texte blanc des boutons sur `--couleur-primaire`, et le texte
+foncé sur `--couleur-secondaire` et `--couleur-accent`. Un vérificateur
+en ligne comme <https://webaim.org/resources/contrastchecker/> permet de
+contrôler un couple de couleurs. Viser au moins 4,5. La commande
+`npm test` le vérifie aussi.
+
 Le fichier se modifie directement sur GitHub : ouvrir le fichier, cliquer
 sur le crayon, puis **Commit changes**.
 
