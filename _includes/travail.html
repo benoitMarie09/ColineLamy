@@ -1,22 +1,24 @@
 {% assign t = include.travail %}
-{% assign nb = t.images | size %}
+{% assign images = t.images | join: "," | split: "," %}
+{% assign nb = images | size %}
+{% assign titre = t.titre | escape %}
 {% assign champs = "annee,technique,format,client" | split: "," %}
-{% capture meta %}{% for champ in champs %}{% if t[champ] and t[champ] != "" %}{{ t[champ] }}|{% endif %}{% endfor %}{% endcapture %}
+{% capture meta %}{% for champ in champs %}{% if t[champ] and t[champ] != "" %}{{ t[champ] | escape }}|{% endif %}{% endfor %}{% endcapture %}
 {% assign meta = meta | split: "|" | join: " · " %}
 <article class="travail" data-slug="{{ t.slug }}">
   <a class="travail__lien" href="#{{ t.slug }}">
-    <img src="{{ t.images[0] | relative_url }}" alt="{{ t.titre }}" loading="lazy">
-    <span class="travail__titre">{{ t.titre }}</span>
+    <img src="{{ images[0] | relative_url }}" alt="{{ titre }}" loading="lazy">
+    <span class="travail__titre">{{ titre }}</span>
     {% if nb > 1 %}<span class="travail__compteur">{{ nb }} images</span>{% endif %}
   </a>
   <template class="travail__contenu">
-    {% for image in t.images %}
-      <img src="{{ image | relative_url }}" alt="{{ t.titre }} — image {{ forloop.index }}/{{ nb }}">
+    {% for image in images %}
+      <img src="{{ image | relative_url }}" alt="{{ titre }} — image {{ forloop.index }}/{{ nb }}">
     {% endfor %}
     <div class="travail__infos">
-      <h2>{{ t.titre }}</h2>
+      <h2>{{ titre }}</h2>
       {% if meta != "" %}<p class="travail__meta">{{ meta }}</p>{% endif %}
-      {% if t.description and t.description != "" %}<p class="travail__description">{{ t.description | newline_to_br }}</p>{% endif %}
+      {% if t.description and t.description != "" %}<p class="travail__description">{{ t.description | escape | newline_to_br }}</p>{% endif %}
     </div>
   </template>
 </article>

@@ -3,11 +3,21 @@ layout: defaut
 ---
 {% assign categorie = site.data.site.categories[page.categorie] %}
 <section class="categorie">
-  <h1 class="categorie__titre">{{ categorie.titre }}</h1>
-  <p class="categorie__phrase">{{ categorie.phrase }}</p>
+  <h1 class="categorie__titre">{{ categorie.titre | escape }}</h1>
+  <p class="categorie__phrase">{{ categorie.phrase | escape }}</p>
 </section>
 
-{% assign travaux = site.travaux | where: "categorie", page.categorie | sort: "ordre", "last" %}
+{% assign avec_ordre = "" | split: "" %}
+{% assign sans_ordre = "" | split: "" %}
+{% assign travaux = site.travaux | where: "categorie", page.categorie %}
+{% for t in travaux %}
+  {% if t.ordre == nil or t.ordre == "" %}
+    {% assign sans_ordre = sans_ordre | push: t %}
+  {% else %}
+    {% assign avec_ordre = avec_ordre | push: t %}
+  {% endif %}
+{% endfor %}
+{% assign travaux = avec_ordre | sort: "ordre" | concat: sans_ordre %}
 {% if travaux.size == 0 %}
   <p class="vide">Travaux à venir.</p>
 {% else %}

@@ -6,11 +6,11 @@ permalink: /a-propos/
 {% assign site_data = site.data.site %}
 <section class="a-propos">
   {% if site_data.photo and site_data.photo != "" %}
-    <img class="a-propos__photo" src="{{ site_data.photo | relative_url }}" alt="{{ site_data.nom }}">
+    <img class="a-propos__photo" src="{{ site_data.photo | relative_url }}" alt="{{ site_data.nom | escape }}">
   {% endif %}
   <div class="a-propos__texte">
     <h1>À propos</h1>
-    <p>{{ site_data.presentation | newline_to_br }}</p>
+    <p>{{ site_data.presentation | escape | newline_to_br }}</p>
     {% if site_data.cv and site_data.cv != "" %}
       <a class="a-propos__cv bouton" href="{{ site_data.cv | relative_url }}" download>Télécharger mon CV</a>
     {% endif %}

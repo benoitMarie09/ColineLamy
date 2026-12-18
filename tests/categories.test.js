@@ -6,7 +6,7 @@ const slugs = html => [...html.matchAll(/data-slug="([^"]+)"/g)].map(m => m[1]);
 
 test('tri par ordre, travaux sans ordre en dernier', () => {
   assert.deepEqual(slugs(lire('dessin/index.html')),
-    ['exemple-tableau-1', 'exemple-tableau-2', 'exemple-tableau-sans-ordre']);
+    ['exemple-tableau-1', 'exemple-tableau-2', 'exemple-caracteres-speciaux', 'exemple-tableau-sans-ordre']);
 });
 
 test('lien direct et compteur pour un travail multi-images', () => {
@@ -40,4 +40,20 @@ test('catégorie vide affiche un message', () => {
 
 test('pas de page générée par travail', () => {
   assert.throws(() => lire('travaux/exemple-tableau-1.html'));
+});
+
+const bloc = slug => lire('dessin/index.html').split(`data-slug="${slug}"`)[1].split('</article>')[0];
+
+test('les textes saisis sont échappés', () => {
+  const html = bloc('exemple-caracteres-speciaux');
+  assert.match(html, /alt="Exemple — &quot;Guillemets&quot; &lt;et&gt; &amp; co"/);
+  assert.match(html, /class="travail__titre">Exemple — &quot;Guillemets&quot; &lt;et&gt; &amp; co</);
+  assert.match(html, /class="travail__description">&lt;b&gt;pas du gras&lt;\/b&gt;</);
+});
+
+test('une image unique saisie en texte est acceptée', () => {
+  const html = bloc('exemple-caracteres-speciaux');
+  assert.match(html, /<img src="\/portfolio\/images\/exemples\/tableau-3\.svg"/);
+  assert.doesNotMatch(html, /travail__compteur/);
+  assert.equal((html.match(/<img /g) ?? []).length, 2);
 });

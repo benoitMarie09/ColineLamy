@@ -4,7 +4,7 @@ import { lire } from './outils.js';
 
 test('à propos sans photo ni CV n’affiche ni image ni lien cassé', () => {
   const html = lire('a-propos/index.html');
-  assert.match(html, /Texte de présentation d'exemple\./);
+  assert.match(html, /Texte de présentation d(&#39;|')exemple\./);
   assert.doesNotMatch(html, /class="a-propos__photo"/);
   assert.doesNotMatch(html, /class="a-propos__cv"/);
 });

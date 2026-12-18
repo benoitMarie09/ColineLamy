@@ -2,8 +2,8 @@
 layout: defaut
 ---
 <section class="accueil">
-  <h1 class="accueil__nom">{{ site.data.site.nom }}</h1>
-  <p class="accueil__accroche">{{ site.data.site.accroche }}</p>
+  <h1 class="accueil__nom">{{ site.data.site.nom | escape }}</h1>
+  <p class="accueil__accroche">{{ site.data.site.accroche | escape }}</p>
 </section>
 
 {% assign cles = "dessin,illustration,communication" | split: "," %}
@@ -14,8 +14,8 @@ layout: defaut
     <a class="categorie-carte" style="--teinte: var(--couleur-{{ teintes[forloop.index0] }})" href="{{ '/' | append: cle | append: '/' | relative_url }}">
       <img src="{{ categorie.couverture | relative_url }}" alt="">
       <span class="categorie-carte__texte">
-        <span class="categorie-carte__titre">{{ categorie.titre }}</span>
-        <span class="categorie-carte__phrase">{{ categorie.phrase }}</span>
+        <span class="categorie-carte__titre">{{ categorie.titre | escape }}</span>
+        <span class="categorie-carte__phrase">{{ categorie.phrase | escape }}</span>
       </span>
     </a>
   {% endfor %}
