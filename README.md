@@ -33,8 +33,9 @@ Le site est en ligne quelques minutes plus tard, à l'adresse
 2. Autoriser l'accès au dépôt `portfolio`, puis le sélectionner.
 3. Le menu affiche deux entrées :
    - **Travaux** : la liste des œuvres ;
-   - **Réglages du site** : nom, accroche, catégories de l'accueil,
-     présentation, photo, CV, e-mail, réseaux.
+   - **Réglages du site** : nom, phrase de positionnement (accroche),
+     catégories de l'accueil, présentation, photo, CV, formation,
+     compétences, logiciels, e-mail, réseaux.
 
 Chaque enregistrement dans Pages CMS crée un commit sur GitHub. Le site
 est republié automatiquement.
@@ -53,6 +54,23 @@ Dans **Travaux**, créer une nouvelle entrée et remplir les champs :
 | Description | non | Les retours à la ligne sont conservés |
 | Année, Technique, Format, Client | non | Affichés sous le titre, séparés par « · » |
 | Ordre d'affichage | non | Voir ci-dessous |
+| Contexte, Cible, Rôle, Outils, Livrables | non | Étude de cas, affichée dans la visionneuse (voir ci-dessous) |
+
+### Présenter un projet de communication
+
+Pour les recruteurs, un projet de communication se lit mieux comme une
+courte étude de cas. Les champs facultatifs suivants s'affichent sous la
+description, uniquement s'ils sont remplis :
+
+- **Contexte ou demande** : pourquoi ce projet (« Lancement d'une gamme… ») ;
+- **Cible** : à qui il s'adresse ;
+- **Rôle** : ce que vous avez réalisé vous-même ;
+- **Outils** : un logiciel par ligne ;
+- **Livrables** : ce qui a été produit (étiquette, affiche, visuel réseaux…).
+
+Conseil : en plus du visuel à plat, ajouter une image du projet **en
+situation** (étiquette sur le produit, affiche dans la rue). Une maquette
+(« mockup ») réalisée dans Photoshop convient.
 
 ### Réordonner
 
@@ -80,6 +98,7 @@ Le site est livré avec du contenu factice, pour voir le rendu.
    « Exemple — ».
 2. Dans **Réglages du site**, remplacer :
    - le nom, l'accroche, la présentation, l'e-mail et les réseaux ;
+   - la formation, les compétences et les logiciels ;
    - les images de couverture des trois catégories.
 3. Supprimer les images du dossier `images/exemples/`, depuis la
    bibliothèque de médias de Pages CMS ou directement sur GitHub. Faire
