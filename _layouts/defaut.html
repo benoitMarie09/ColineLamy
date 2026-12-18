@@ -3,7 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.data.site.nom | escape }}</title>
+  {% assign titre_page = page.title %}
+  {% if page.categorie %}{% assign titre_page = site.data.site.categories[page.categorie].titre %}{% endif %}
+  <title>{% if titre_page %}{{ titre_page | escape }} · {% endif %}{{ site.data.site.nom | escape }}</title>
   <link rel="stylesheet" href="{{ '/assets/css/theme.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
 </head>

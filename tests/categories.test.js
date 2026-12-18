@@ -61,3 +61,11 @@ test('une image unique saisie en texte est acceptée', () => {
 test('un « | » saisi dans un champ reste du texte', () => {
   assert.match(bloc('exemple-caracteres-speciaux'), /class="travail__meta">A4 \| recto</);
 });
+
+test('le titre d’onglet d’une catégorie vient des réglages du site', async () => {
+  const { readFileSync } = await import('node:fs');
+  for (const cle of ['dessin', 'illustration', 'communication']) {
+    assert.doesNotMatch(readFileSync(`${cle}.html`, 'utf8'), /^title:/m);
+  }
+  assert.match(lire('dessin/index.html'), /<title>Dessin · Prénom Nom \(exemple\)<\/title>/);
+});
