@@ -23,7 +23,7 @@ const ouvrir = travail => {
 };
 
 const synchroniser = () => {
-  const slug = decodeURIComponent(location.hash.slice(1));
+  const slug = location.hash.slice(1);
   const travail = slug && [...document.querySelectorAll('.travail')].find(t => t.dataset.slug === slug);
   if (travail) ouvrir(travail);
   else if (dialog.open) dialog.close();
