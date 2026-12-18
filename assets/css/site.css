@@ -89,12 +89,12 @@ img {
 }
 
 .accueil {
-  padding-block: calc(var(--espace) * 2.5) calc(var(--espace) * 2);
+  padding-block: var(--espace);
 }
 
 .accueil__nom {
   margin: 0;
-  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  font-size: clamp(2.25rem, 5vw, 3.5rem);
   font-weight: 500;
   letter-spacing: -0.03em;
 }
@@ -131,7 +131,7 @@ img {
 
 .categorie-carte img {
   width: 100%;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 16 / 9;
   object-fit: cover;
 }
 
@@ -139,7 +139,7 @@ img {
   display: flex;
   flex-direction: column;
   gap: 0.25rem;
-  padding: var(--espace);
+  padding: 1rem var(--espace);
 }
 
 .categorie-carte__titre {
@@ -436,14 +436,14 @@ img {
 }
 
 .accueil__accroche {
-  max-width: 40ch;
+  max-width: 75ch;
 }
 
 .accueil__actions {
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem;
-  margin-top: calc(var(--espace) * 1.25);
+  margin-top: var(--espace);
 }
 
 .bouton--contour {
