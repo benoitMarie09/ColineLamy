@@ -1,5 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
-  <rect width="1200" height="900" fill="#8b6fc6"/>
-  <circle cx="900" cy="225" r="240" fill="#ffffff" fill-opacity="0.35"/>
-  <text x="50%" y="50%" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="100" fill="#ffffff">Exemple — paysage</text>
+  <defs>
+    <linearGradient id="fond" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2b2539"/>
+      <stop offset="1" stop-color="#473d5e"/>
+    </linearGradient>
+    <radialGradient id="lueur1"><stop offset="0" stop-color="#b69cf0" stop-opacity="0.75"/><stop offset="1" stop-color="#b69cf0" stop-opacity="0"/></radialGradient>
+    <radialGradient id="lueur2"><stop offset="0" stop-color="#f5b26b" stop-opacity="0.4"/><stop offset="1" stop-color="#f5b26b" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#fond)"/>
+  <circle cx="753" cy="437" r="495" fill="url(#lueur1)"/>
+  <circle cx="295" cy="854" r="405" fill="url(#lueur2)"/>
+  <circle cx="416" cy="497" r="172" fill="none" stroke="#f3eef8" stroke-opacity="0.35" stroke-width="5.4"/>
+  <circle cx="96" cy="81" r="8.1" fill="#b69cf0" fill-opacity="0.90"/><circle cx="136" cy="81" r="8.1" fill="#b69cf0" fill-opacity="0.75"/><circle cx="177" cy="81" r="8.1" fill="#b69cf0" fill-opacity="0.60"/><circle cx="218" cy="81" r="8.1" fill="#b69cf0" fill-opacity="0.45"/><circle cx="258" cy="81" r="8.1" fill="#b69cf0" fill-opacity="0.30"/>
+  <text x="96" y="756" font-family="Outfit, system-ui, sans-serif" font-size="32" letter-spacing="7.2" fill="#b69cf0">EXEMPLE</text>
+  <text x="96" y="828" font-family="Outfit, system-ui, sans-serif" font-size="72" font-weight="600" fill="#f3eef8">Paysage</text>
 </svg>

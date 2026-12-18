@@ -1,6 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
-  <rect width="800" height="1000" fill="#8fb996"/>
-  <circle cx="600" cy="250" r="160" fill="#ffffff" fill-opacity="0.35"/>
-  <circle cx="200" cy="750" r="266" fill="#ffffff" fill-opacity="0.2"/>
-  <text x="50%" y="50%" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="80" fill="#ffffff">Exemple</text>
+  <defs>
+    <linearGradient id="fond" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#292a32"/>
+      <stop offset="1" stop-color="#414c4a"/>
+    </linearGradient>
+    <radialGradient id="lueur1"><stop offset="0" stop-color="#9fd1a8" stop-opacity="0.75"/><stop offset="1" stop-color="#9fd1a8" stop-opacity="0"/></radialGradient>
+    <radialGradient id="lueur2"><stop offset="0" stop-color="#b69cf0" stop-opacity="0.4"/><stop offset="1" stop-color="#b69cf0" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#fond)"/>
+  <circle cx="434" cy="322" r="440" fill="url(#lueur1)"/>
+  <circle cx="450" cy="632" r="360" fill="url(#lueur2)"/>
+  <circle cx="525" cy="621" r="207" fill="none" stroke="#f3eef8" stroke-opacity="0.35" stroke-width="4.8"/>
+  <circle cx="64" cy="90" r="7.2" fill="#9fd1a8" fill-opacity="0.90"/><circle cx="100" cy="90" r="7.2" fill="#9fd1a8" fill-opacity="0.75"/><circle cx="136" cy="90" r="7.2" fill="#9fd1a8" fill-opacity="0.60"/><circle cx="172" cy="90" r="7.2" fill="#9fd1a8" fill-opacity="0.45"/><circle cx="208" cy="90" r="7.2" fill="#9fd1a8" fill-opacity="0.30"/>
+  <text x="64" y="872" font-family="Outfit, system-ui, sans-serif" font-size="28" letter-spacing="6.4" fill="#9fd1a8">EXEMPLE</text>
 </svg>
