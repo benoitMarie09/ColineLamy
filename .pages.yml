@@ -87,6 +87,7 @@ content:
               - name: couverture
                 label: Image de couverture
                 type: image
+                required: true
           - name: illustration
             label: Illustration
             type: object
@@ -101,6 +102,7 @@ content:
               - name: couverture
                 label: Image de couverture
                 type: image
+                required: true
           - name: communication
             label: Communication
             type: object
@@ -115,6 +117,7 @@ content:
               - name: couverture
                 label: Image de couverture
                 type: image
+                required: true
       - name: presentation
         label: Présentation (page À propos)
         type: text

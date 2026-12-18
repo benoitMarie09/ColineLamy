@@ -12,7 +12,7 @@ layout: defaut
   {% for cle in cles %}
     {% assign categorie = site.data.site.categories[cle] %}
     <a class="categorie-carte" style="--teinte: var(--couleur-{{ teintes[forloop.index0] }})" href="{{ '/' | append: cle | append: '/' | relative_url }}">
-      <img src="{{ categorie.couverture | relative_url }}" alt="">
+      {% if categorie.couverture and categorie.couverture != "" %}<img src="{{ categorie.couverture | relative_url }}" alt="">{% endif %}
       <span class="categorie-carte__texte">
         <span class="categorie-carte__titre">{{ categorie.titre | escape }}</span>
         <span class="categorie-carte__phrase">{{ categorie.phrase | escape }}</span>

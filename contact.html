@@ -6,7 +6,9 @@ permalink: /contact/
 {% assign site_data = site.data.site %}
 <section class="contact">
   <h1>Contact</h1>
+  {% if site_data.email and site_data.email != "" %}
   <a class="bouton" href="mailto:{{ site_data.email | escape }}">{{ site_data.email | escape }}</a>
+  {% endif %}
   {% if site_data.reseaux.size > 0 %}
     <ul class="reseaux">
       {% for reseau in site_data.reseaux %}
