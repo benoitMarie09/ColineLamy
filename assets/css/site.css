@@ -319,7 +319,6 @@ img {
 
 .visionneuse__infos {
   grid-area: infos;
-  text-align: center;
 }
 
 .visionneuse__infos h2 {
@@ -333,7 +332,7 @@ img {
 }
 
 .travail__description {
-  margin: 0.5rem auto 0;
+  margin: 0.5rem 0 0;
   max-width: 60ch;
 }
 
@@ -399,6 +398,29 @@ img {
   color: var(--couleur-sur-couleur);
 }
 
+@media (min-width: 1000px) {
+  .visionneuse {
+    width: min(100% - 2rem, 1280px);
+  }
+
+  .visionneuse[open] {
+    grid-template-columns: auto minmax(0, 1fr) auto 20rem;
+    grid-template-areas:
+      ". . . fermer"
+      "prec scene suiv infos";
+  }
+
+  .visionneuse__scene img {
+    max-height: calc(100vh - 9rem);
+  }
+
+  .visionneuse__infos {
+    align-self: start;
+    max-height: calc(100vh - 8rem);
+    overflow-y: auto;
+  }
+}
+
 @media (max-width: 700px) {
   .visionneuse {
     padding: 0.75rem;
@@ -423,11 +445,10 @@ img {
   grid-template-columns: max-content 1fr;
   gap: 0.35rem 1.25rem;
   max-width: 60ch;
-  margin: 1rem auto 0;
+  margin: 1rem 0 0;
   padding: 1rem 1.25rem;
   border-radius: var(--rayon-petit);
   background: var(--couleur-fond);
-  text-align: left;
 }
 
 .travail__etude dt {
