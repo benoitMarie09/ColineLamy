@@ -7,18 +7,19 @@
 
 :root {
   color-scheme: dark;
-  --couleur-fond: #1c1825;
-  --couleur-surface: #262033;
-  --couleur-texte: #f3eef8;
-  --couleur-texte-doux: #b9b0c9;
+  --couleur-fond: #131316;
+  --couleur-surface: #1c1c21;
+  --couleur-texte: #ececef;
+  --couleur-texte-doux: #a1a1aa;
   --couleur-primaire: #b69cf0;
   --couleur-secondaire: #9fd1a8;
   --couleur-accent: #f5b26b;
-  --couleur-sur-couleur: #1c1825;
-  --rayon: 22px;
-  --rayon-petit: 12px;
-  --rayon-pilule: 999px;
-  --ombre: 0 8px 28px rgb(0 0 0 / 0.35);
+  --couleur-sur-couleur: #131316;
+  --rayon: 10px;
+  --rayon-petit: 6px;
+  --rayon-pilule: 8px;
+  --ombre: 0 0 0 1px rgb(255 255 255 / 0.06);
+  --couleur-trait: rgb(255 255 255 / 0.18);
   --police-titres: "Outfit", system-ui, sans-serif;
   --police-texte: "Outfit", system-ui, sans-serif;
   --largeur-max: 1200px;
