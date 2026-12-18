@@ -110,6 +110,18 @@ Conseil : en plus du visuel à plat, ajouter une image du projet **en
 situation** (étiquette sur le produit, affiche dans la rue). Une maquette
 (« mockup ») réalisée dans Photoshop convient.
 
+### Mettre des projets en avant
+
+Cocher **Projet phare** sur un travail l'affiche sur l'accueil, dans la
+section « Projets phares », sous les catégories. Trois projets au
+maximum sont montrés, dans l'ordre Communication, Illustration, Dessin,
+puis selon l'ordre d'affichage. Choisir de préférence un projet par
+catégorie, ou trois projets de communication si c'est le poste visé.
+
+Sous chaque vignette, une ligne reprend le **client** et la **technique
+ou type de projet** (par exemple « Miellerie Exemple · Identité
+visuelle, packaging »). Elle n'apparaît que si l'un des deux est rempli.
+
 ### Réordonner
 
 Dans chaque catégorie, les travaux sont triés par **Ordre d'affichage**,
