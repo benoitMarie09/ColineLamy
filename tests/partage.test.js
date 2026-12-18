@@ -35,7 +35,9 @@ test('l’image de partage est un PNG de 1200 × 630', () => {
 
 test('icônes d’onglet et d’écran d’accueil déclarées et publiées', () => {
   const html = lire('index.html');
-  assert.match(html, /<link rel="icon" href="\/portfolio\/favicon\.svg" type="image\/svg\+xml">/);
+  assert.match(html, /<link rel="icon" href="\/portfolio\/favicon-32\.png" sizes="32x32" type="image\/png">\s*<link rel="icon" href="\/portfolio\/favicon\.svg" type="image\/svg\+xml">/);
+  const png32 = readFileSync('_site/favicon-32.png');
+  assert.deepEqual([png32.readUInt32BE(16), png32.readUInt32BE(20)], [32, 32]);
   assert.match(html, /<link rel="apple-touch-icon" href="\/portfolio\/apple-touch-icon\.png">/);
   assert.match(lire('favicon.svg'), /^<svg /);
   const png = readFileSync('_site/apple-touch-icon.png');
