@@ -35,3 +35,16 @@ test('sans logo, l’en-tête affiche le nom sans image', () => {
   assert.match(entete, /<a class="entete__nom" href="\/portfolio\/">\s*Prénom Nom \(exemple\)<\/a>/);
   assert.doesNotMatch(entete, /<img/);
 });
+
+test('accueil met en avant trois projets phares, dans l’ordre des catégories', () => {
+  const section = lire('index.html').split('<section class="phares"')[1]?.split('</section>')[0] ?? '';
+  assert.match(section, /<h2 class="phares__titre">Projets phares<\/h2>/);
+  const liens = [...section.matchAll(/<a class="phare" href="([^"]+)"/g)].map(m => m[1]);
+  assert.deepEqual(liens, [
+    '/portfolio/communication/#exemple-etiquette',
+    '/portfolio/illustration/#exemple-livre-jeunesse',
+    '/portfolio/dessin/#exemple-tableau-1',
+  ]);
+  assert.match(section, /src="\/portfolio\/images\/exemples\/etiquette-1\.svg"/);
+  assert.match(section, /<span class="travail__resume">Miellerie Exemple · Identité visuelle, packaging<\/span>/);
+});

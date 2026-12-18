@@ -1,0 +1,7 @@
+{% assign resume = "" %}
+{% if include.travail.client and include.travail.client != "" %}{% assign resume = include.travail.client | escape %}{% endif %}
+{% if include.travail.technique and include.travail.technique != "" %}
+  {% if resume != "" %}{% assign resume = resume | append: " · " %}{% endif %}
+  {% assign technique = include.travail.technique | escape %}
+  {% assign resume = resume | append: technique %}
+{% endif %}

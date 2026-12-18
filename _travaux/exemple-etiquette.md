@@ -16,4 +16,5 @@ outils:
   - Photoshop
 livrables: "Étiquettes, affiche A3, visuel pour les réseaux sociaux"
 ordre: 1
+phare: true
 ---

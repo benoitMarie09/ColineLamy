@@ -72,6 +72,10 @@ content:
       - name: livrables
         label: Livrables
         type: text
+      - name: phare
+        label: Projet phare
+        description: Affiché sur l'accueil, dans la section Projets phares (3 au maximum, dans l'ordre Communication, Illustration, Dessin).
+        type: boolean
       - name: ordre
         label: Ordre d'affichage
         description: Les plus petits nombres s'affichent en premier. Sans ordre, le travail passe en dernier.

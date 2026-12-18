@@ -6,4 +6,5 @@ images:
 annee: 2023
 technique: "Aquarelle"
 ordre: 2
+phare: true
 ---

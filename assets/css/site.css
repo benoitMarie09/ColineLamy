@@ -162,7 +162,8 @@ img {
 }
 
 @media (max-width: 700px) {
-  .categories {
+  .categories,
+  .phares__grille {
     grid-template-columns: 1fr;
   }
 }
@@ -228,6 +229,38 @@ img {
   padding-top: 0.15rem;
   color: var(--couleur-texte-doux);
   font-size: 0.9rem;
+}
+
+.phares {
+  padding-block: calc(var(--espace) * 2) var(--espace);
+}
+
+.phares__titre {
+  margin: 0 0 1rem;
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+
+.phares__grille {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--espace);
+}
+
+.phare {
+  color: var(--couleur-texte);
+  text-decoration: none;
+}
+
+.phare img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--rayon-petit);
+}
+
+.phare:hover img {
+  box-shadow: 0 0 0 1px var(--couleur-trait);
 }
 
 .travail__compteur {

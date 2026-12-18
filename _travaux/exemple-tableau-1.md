@@ -9,4 +9,5 @@ technique: "Huile sur toile"
 format: "60 × 80 cm"
 client: "Galerie Exemple"
 ordre: 1
+phare: true
 ---

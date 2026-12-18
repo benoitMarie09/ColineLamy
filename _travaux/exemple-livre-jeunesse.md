@@ -11,4 +11,5 @@ annee: 2025
 technique: "Gouache et numérique"
 client: "Éditions Exemple"
 ordre: 1
+phare: true
 ---

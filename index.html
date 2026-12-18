@@ -28,3 +28,26 @@ layout: defaut
     </a>
   {% endfor %}
 </div>
+
+{% assign phares = "" | split: "" %}
+{% for cle in cles %}
+  {% assign travaux = site.travaux | where: "categorie", cle | where: "phare", true %}
+  {% include trier.html travaux=travaux %}
+  {% assign phares = phares | concat: travaux_tries %}
+{% endfor %}
+{% if phares.size > 0 %}
+  <section class="phares">
+    <h2 class="phares__titre">Projets phares</h2>
+    <div class="phares__grille">
+      {% for t in phares limit: 3 %}
+        {% assign images = t.images | join: "," | split: "," %}
+        {% include resume.html travail=t %}
+        <a class="phare" href="{{ '/' | append: t.categorie | append: '/' | relative_url }}#{{ t.slug }}">
+          <img src="{{ images[0] | relative_url }}" alt="" loading="lazy">
+          <span class="travail__titre">{{ t.titre | escape }}</span>
+          {% if resume != "" %}<span class="travail__resume">{{ resume }}</span>{% endif %}
+        </a>
+      {% endfor %}
+    </div>
+  </section>
+{% endif %}
