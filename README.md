@@ -47,7 +47,7 @@ Dans **Travaux**, créer une nouvelle entrée et remplir les champs :
 
 | Champ | Obligatoire | Remarque |
 |---|---|---|
-| Titre | oui | Sert aussi à créer le lien direct vers le travail |
+| Titre | oui | Sert aussi à créer le lien direct vers le travail. Donner un titre différent à chaque travail |
 | Catégorie | oui | Dessin, Illustration ou Communication |
 | Images | oui | Une ou plusieurs. La première sert de vignette |
 | Description | non | Les retours à la ligne sont conservés |
@@ -81,9 +81,10 @@ Le site est livré avec du contenu factice, pour voir le rendu.
 2. Dans **Réglages du site**, remplacer :
    - le nom, l'accroche, la présentation, l'e-mail et les réseaux ;
    - les images de couverture des trois catégories.
-3. Dans la bibliothèque de médias, supprimer le dossier `exemples`. Faire cette étape
-   **après** avoir remplacé les couvertures, sinon l'accueil n'aurait plus
-   d'images.
+3. Supprimer les images du dossier `images/exemples/`, depuis la
+   bibliothèque de médias de Pages CMS ou directement sur GitHub. Faire
+   cette étape **après** avoir remplacé les couvertures, sinon l'accueil
+   n'aurait plus d'images.
 
 ## 5. Préparer les images
 
