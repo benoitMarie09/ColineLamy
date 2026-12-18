@@ -57,3 +57,7 @@ test('une image unique saisie en texte est acceptée', () => {
   assert.doesNotMatch(html, /travail__compteur/);
   assert.equal((html.match(/<img /g) ?? []).length, 2);
 });
+
+test('un « | » saisi dans un champ reste du texte', () => {
+  assert.match(bloc('exemple-caracteres-speciaux'), /class="travail__meta">A4 \| recto</);
+});
