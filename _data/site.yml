@@ -1,41 +1,40 @@
-nom: "Prénom Nom (exemple)"
-logo: ""
-accroche: "Illustration et design graphique : identité visuelle, édition jeunesse, supports de communication"
-disponibilite: "En recherche d’alternance en communication (exemple)"
+nom: Coline Lamy
+accroche: >-
+  Illustration et design graphique : identité visuelle, édition jeunesse,
+  supports de communication
+disponibilite: En recherche d’alternance en communication (exemple)
 categories:
   dessin:
-    titre: "Dessin"
-    phrase: "Tableaux"
-    couverture: "/images/exemples/couverture-dessin.svg"
+    titre: Dessin
+    phrase: Tableaux
+    couverture: /images/exemples/couverture-dessin.svg
   illustration:
-    titre: "Illustration"
-    phrase: "Livres jeunesse, affiches"
-    couverture: "/images/exemples/couverture-illustration.svg"
+    titre: Illustration
+    phrase: Livres jeunesse, affiches
+    couverture: /images/exemples/couverture-illustration.svg
   communication:
-    titre: "Communication"
-    phrase: "Affiches, étiquettes, création digitale"
-    couverture: "/images/exemples/couverture-communication.svg"
-presentation: "Texte de présentation d'exemple."
-image_partage: "/images/partage.png"
-photo: ""
-cv: ""
-email: "exemple@example.com"
-reseaux:
-  - libelle: "Instagram"
-    url: "https://instagram.com/exemple"
+    titre: Communication
+    phrase: Affiches, étiquettes, création digitale
+    couverture: /images/exemples/couverture-communication.svg
+presentation: Texte de présentation d'exemple.
+image_partage: /images/partage.png
 formation:
-  - periode: "2026 – 2027"
-    intitule: "Formation en communication (en cours)"
-    etablissement: "Établissement exemple"
-  - periode: "2018 – 2021"
-    intitule: "Diplôme en arts appliqués"
-    etablissement: "École exemple"
+  - periode: 2026 – 2027
+    intitule: Formation en communication (en cours)
+    etablissement: Établissement exemple
+  - periode: 2018 – 2021
+    intitule: Diplôme en arts appliqués
+    etablissement: École exemple
 competences:
-  - "Identité visuelle"
-  - "Illustration"
-  - "Mise en page"
+  - Identité visuelle
+  - Illustration
+  - Mise en page
 logiciels:
-  - "Illustrator"
-  - "Photoshop"
-  - "InDesign"
-  - "Procreate"
+  - Illustrator
+  - Photoshop
+  - InDesign
+  - Procreate
+email: exemple@example.com
+reseaux:
+  - libelle: Instagram
+    url: https://instagram.com/exemple
