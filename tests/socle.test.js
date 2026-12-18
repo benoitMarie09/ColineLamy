@@ -5,15 +5,15 @@ import { lire } from './outils.js';
 
 test('accueil lie le thème sous le baseurl', () => {
   const html = lire('index.html');
-  assert.match(html, /href="\/portfolio\/assets\/css\/theme\.css"/);
-  assert.match(html, /href="\/portfolio\/assets\/css\/site\.css"/);
+  assert.match(html, /href="\/ColineLamy\/assets\/css\/theme\.css"/);
+  assert.match(html, /href="\/ColineLamy\/assets\/css\/site\.css"/);
   assert.match(html, /<html lang="fr">/);
 });
 
 test('en-tête affiche le nom et la navigation', () => {
   const html = lire('index.html');
-  assert.match(html, /href="\/portfolio\/a-propos\/"/);
-  assert.match(html, /href="\/portfolio\/contact\/"/);
+  assert.match(html, /href="\/ColineLamy\/a-propos\/"/);
+  assert.match(html, /href="\/ColineLamy\/contact\/"/);
 });
 
 test('les fichiers techniques ne sont pas publiés', () => {

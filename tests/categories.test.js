@@ -29,7 +29,7 @@ test('ligne méta composée des seuls champs présents', () => {
 
 test('images sous le baseurl, chargement différé', () => {
   const html = lire('dessin/index.html');
-  assert.match(html, /<img src="\/portfolio\/images\/[^"]+" alt="[^"]+" loading="lazy">/);
+  assert.match(html, /<img src="\/ColineLamy\/images\/[^"]+" alt="[^"]+" loading="lazy">/);
 });
 
 
@@ -48,7 +48,7 @@ test('les textes saisis sont échappés', () => {
 
 test('une image unique saisie en texte est acceptée', () => {
   const html = bloc('exemple-caracteres-speciaux');
-  assert.match(html, /<img src="\/portfolio\/images\/exemples\/tableau-3\.svg"/);
+  assert.match(html, /<img src="\/ColineLamy\/images\/exemples\/tableau-3\.svg"/);
   assert.doesNotMatch(html, /travail__compteur/);
   assert.equal((html.match(/<img /g) ?? []).length, 2);
 });

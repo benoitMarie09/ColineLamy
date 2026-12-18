@@ -13,15 +13,15 @@ test('accueil affiche nom et phrase de positionnement', () => {
 
 test('la catégorie Communication est présentée en premier', () => {
   const html = lire('index.html');
-  assert.deepEqual(liensCartes(html), ['/portfolio/communication/', '/portfolio/illustration/', '/portfolio/dessin/']);
-  assert.match(html, /style="--teinte: var\(--couleur-accent\)" href="\/portfolio\/communication\/"/);
-  assert.match(html, /style="--teinte: var\(--couleur-primaire\)" href="\/portfolio\/dessin\/"/);
-  assert.match(html, /src="\/portfolio\/images\/exemples\/couverture-communication\.svg"/);
+  assert.deepEqual(liensCartes(html), ['/ColineLamy/communication/', '/ColineLamy/illustration/', '/ColineLamy/dessin/']);
+  assert.match(html, /style="--teinte: var\(--couleur-accent\)" href="\/ColineLamy\/communication\/"/);
+  assert.match(html, /style="--teinte: var\(--couleur-primaire\)" href="\/ColineLamy\/dessin\/"/);
+  assert.match(html, /src="\/ColineLamy\/images\/exemples\/couverture-communication\.svg"/);
 });
 
 test('accueil propose de contacter, sans bouton CV si aucun CV n’est fourni', () => {
   const actions = lire('index.html').split('class="accueil__actions"')[1]?.split('</div>')[0] ?? '';
-  assert.match(actions, /<a class="bouton" href="\/portfolio\/contact\/">Me contacter<\/a>/);
+  assert.match(actions, /<a class="bouton" href="\/ColineLamy\/contact\/">Me contacter<\/a>/);
   assert.doesNotMatch(actions, /CV/);
 });
 
@@ -32,7 +32,7 @@ test('accueil indique la disponibilité sous l’accroche', () => {
 
 test('sans logo, l’en-tête affiche le nom sans image', () => {
   const entete = lire('index.html').split('<header class="entete">')[1].split('</header>')[0];
-  assert.match(entete, /<a class="entete__nom" href="\/portfolio\/">\s*Prénom Nom \(exemple\)<\/a>/);
+  assert.match(entete, /<a class="entete__nom" href="\/ColineLamy\/">\s*Prénom Nom \(exemple\)<\/a>/);
   assert.doesNotMatch(entete, /<img/);
 });
 
@@ -41,10 +41,10 @@ test('accueil met en avant trois projets phares, dans l’ordre des catégories'
   assert.match(section, /<h2 class="phares__titre">Projets phares<\/h2>/);
   const liens = [...section.matchAll(/<a class="phare" href="([^"]+)"/g)].map(m => m[1]);
   assert.deepEqual(liens, [
-    '/portfolio/communication/#exemple-etiquette',
-    '/portfolio/illustration/#exemple-livre-jeunesse',
-    '/portfolio/dessin/#exemple-tableau-1',
+    '/ColineLamy/communication/#exemple-etiquette',
+    '/ColineLamy/illustration/#exemple-livre-jeunesse',
+    '/ColineLamy/dessin/#exemple-tableau-1',
   ]);
-  assert.match(section, /src="\/portfolio\/images\/exemples\/etiquette-1\.svg"/);
+  assert.match(section, /src="\/ColineLamy\/images\/exemples\/etiquette-1\.svg"/);
   assert.match(section, /<span class="travail__resume">Miellerie Exemple · Identité visuelle, packaging<\/span>/);
 });
