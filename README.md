@@ -123,6 +123,7 @@ un seul fichier : `assets/css/theme.css`.
 | `--couleur-accent` | Orange : carte Communication, pastille « N images » |
 | `--rayon` | Arrondi des grandes cartes |
 | `--rayon-petit` | Arrondi des images |
+| `--rayon-pilule` | Arrondi des boutons et pastilles (`999px` = bords entièrement ronds) |
 | `--ombre` | Ombre portée des cartes |
 | `--police-titres` | Police des titres |
 | `--police-texte` | Police du texte |
