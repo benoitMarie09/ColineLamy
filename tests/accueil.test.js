@@ -29,3 +29,9 @@ test('accueil indique la disponibilité sous l’accroche', () => {
   const html = lire('index.html');
   assert.match(html, /<\/p>\s*<p class="accueil__disponibilite">En recherche d’alternance en communication \(exemple\)<\/p>\s*<div class="accueil__actions">/);
 });
+
+test('sans logo, l’en-tête affiche le nom sans image', () => {
+  const entete = lire('index.html').split('<header class="entete">')[1].split('</header>')[0];
+  assert.match(entete, /<a class="entete__nom" href="\/portfolio\/">\s*Prénom Nom \(exemple\)<\/a>/);
+  assert.doesNotMatch(entete, /<img/);
+});

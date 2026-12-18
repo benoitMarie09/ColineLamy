@@ -85,6 +85,12 @@ content:
         label: Nom
         type: string
         required: true
+      - name: logo
+        label: Logo
+        description: Affiché à gauche du nom dans l'en-tête. SVG ou PNG à fond transparent, de préférence carré.
+        type: image
+        options:
+          extensions: [svg, png]
       - name: accroche
         label: Phrase d'accroche
         type: string

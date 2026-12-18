@@ -1,6 +1,8 @@
 <header class="entete">
   <div class="conteneur entete__contenu">
-    <a class="entete__nom" href="{{ '/' | relative_url }}">{{ site.data.site.nom | escape }}</a>
+    <a class="entete__nom" href="{{ '/' | relative_url }}">
+      {%- if site.data.site.logo and site.data.site.logo != "" %}<img class="entete__logo" src="{{ site.data.site.logo | relative_url }}" alt="">{% endif %}
+      {{ site.data.site.nom | escape }}</a>
     <nav class="entete__nav">
       <a href="{{ '/a-propos/' | relative_url }}">À propos</a>
       <a href="{{ '/contact/' | relative_url }}">Contact</a>

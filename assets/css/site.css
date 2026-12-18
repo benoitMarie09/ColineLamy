@@ -57,11 +57,19 @@ img {
 }
 
 .entete__nom {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
   font-family: var(--police-titres);
   font-size: 1.25rem;
   font-weight: 500;
   color: var(--couleur-texte);
   text-decoration: none;
+}
+
+.entete__logo {
+  width: auto;
+  height: 2.25rem;
 }
 
 .entete__nav {
