@@ -20,3 +20,19 @@ email: "exemple@example.com"
 reseaux:
   - libelle: "Instagram"
     url: "https://instagram.com/exemple"
+formation:
+  - periode: "2026 – 2027"
+    intitule: "Formation en communication (en cours)"
+    etablissement: "Établissement exemple"
+  - periode: "2018 – 2021"
+    intitule: "Diplôme en arts appliqués"
+    etablissement: "École exemple"
+competences:
+  - "Identité visuelle"
+  - "Illustration"
+  - "Mise en page"
+logiciels:
+  - "Illustrator"
+  - "Photoshop"
+  - "InDesign"
+  - "Procreate"

@@ -1,0 +1,7 @@
+{% if site.data.site.reseaux.size > 0 %}
+  <ul class="reseaux">
+    {% for reseau in site.data.site.reseaux %}
+      <li><a class="reseau" href="{{ reseau.url | escape }}">{{ reseau.libelle | escape }}</a></li>
+    {% endfor %}
+  </ul>
+{% endif %}

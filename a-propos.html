@@ -14,5 +14,26 @@ permalink: /a-propos/
     {% if site_data.cv and site_data.cv != "" %}
       <a class="a-propos__cv bouton" href="{{ site_data.cv | relative_url }}" download>Télécharger mon CV</a>
     {% endif %}
+
+    {% if site_data.formation.size > 0 %}
+      <h2 class="a-propos__rubrique">Formation</h2>
+      <ul class="formation">
+        {% for f in site_data.formation %}
+          <li class="formation__item"><span class="formation__periode">{{ f.periode | escape }}</span> <strong>{{ f.intitule | escape }}</strong> <span>{{ f.etablissement | escape }}</span></li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+
+    {% if site_data.competences.size > 0 %}
+      <h2 class="a-propos__rubrique">Compétences</h2>
+      <ul class="etiquettes competences">{% for c in site_data.competences %}<li>{{ c | escape }}</li>{% endfor %}</ul>
+    {% endif %}
+
+    {% if site_data.logiciels.size > 0 %}
+      <h2 class="a-propos__rubrique">Logiciels</h2>
+      <ul class="etiquettes logiciels">{% for l in site_data.logiciels %}<li>{{ l | escape }}</li>{% endfor %}</ul>
+    {% endif %}
+
+    {% include reseaux.html %}
   </div>
 </section>

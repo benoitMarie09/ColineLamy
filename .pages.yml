@@ -148,6 +148,29 @@ content:
         type: file
         options:
           extensions: [pdf]
+      - name: formation
+        label: Formation (page À propos)
+        type: object
+        list: true
+        fields:
+          - name: periode
+            label: Période (ex. 2026 – 2027)
+            type: string
+          - name: intitule
+            label: Intitulé
+            type: string
+            required: true
+          - name: etablissement
+            label: Établissement
+            type: string
+      - name: competences
+        label: Compétences (page À propos)
+        type: string
+        list: true
+      - name: logiciels
+        label: Logiciels (page À propos)
+        type: string
+        list: true
       - name: email
         label: E-mail
         type: string
