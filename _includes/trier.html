@@ -1,0 +1,10 @@
+{% assign avec_ordre = "" | split: "" %}
+{% assign sans_ordre = "" | split: "" %}
+{% for t in include.travaux %}
+  {% if t.ordre == nil or t.ordre == "" %}
+    {% assign sans_ordre = sans_ordre | push: t %}
+  {% else %}
+    {% assign avec_ordre = avec_ordre | push: t %}
+  {% endif %}
+{% endfor %}
+{% assign travaux_tries = avec_ordre | sort: "ordre" | concat: sans_ordre %}

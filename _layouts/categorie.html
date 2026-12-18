@@ -7,17 +7,9 @@ layout: defaut
   <p class="categorie__phrase">{{ categorie.phrase | escape }}</p>
 </section>
 
-{% assign avec_ordre = "" | split: "" %}
-{% assign sans_ordre = "" | split: "" %}
 {% assign travaux = site.travaux | where: "categorie", page.categorie %}
-{% for t in travaux %}
-  {% if t.ordre == nil or t.ordre == "" %}
-    {% assign sans_ordre = sans_ordre | push: t %}
-  {% else %}
-    {% assign avec_ordre = avec_ordre | push: t %}
-  {% endif %}
-{% endfor %}
-{% assign travaux = avec_ordre | sort: "ordre" | concat: sans_ordre %}
+{% include trier.html travaux=travaux %}
+{% assign travaux = travaux_tries %}
 {% if travaux.size == 0 %}
   <p class="vide">Travaux à venir.</p>
 {% else %}
