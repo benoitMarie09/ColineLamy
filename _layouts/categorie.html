@@ -17,3 +17,12 @@ layout: defaut
     {% endfor %}
   </div>
 {% endif %}
+
+<dialog class="visionneuse" aria-label="Visionneuse">
+  <button class="visionneuse__fermer" aria-label="Fermer">×</button>
+  <button class="visionneuse__prec" aria-label="Image précédente">‹</button>
+  <div class="visionneuse__scene"></div>
+  <button class="visionneuse__suiv" aria-label="Image suivante">›</button>
+  <div class="visionneuse__infos"></div>
+</dialog>
+<script src="{{ '/assets/js/visionneuse.js' | relative_url }}" defer></script>
