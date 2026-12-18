@@ -5,27 +5,26 @@ publié avec GitHub Pages et modifiable avec Pages CMS.
 
 ## 1. Publier le site sur GitHub Pages
 
-1. Sur GitHub, créer un dépôt **public** nommé `portfolio`. Un dépôt privé
-   ne peut pas être publié gratuitement.
-2. Pousser ce dossier dans le dépôt :
+Le site est publié depuis le dépôt
+<https://github.com/benoitMarie09/ColineLamy>, qui doit être **public** :
+un dépôt privé ne peut pas être publié gratuitement.
+
+1. Pousser ce dossier dans le dépôt :
 
    ```bash
-   git remote add origin git@github.com:<compte>/portfolio.git
    git push -u origin main
    ```
 
-3. Dans le dépôt GitHub, ouvrir **Settings → Pages** :
+2. Dans le dépôt GitHub, ouvrir **Settings → Pages** :
    - Source : *Deploy from a branch* ;
    - Branche : `main`, dossier `/ (root)`.
-4. Dans `_config.yml`, remplacer `COMPTE` par le nom du compte GitHub :
-
-   ```yaml
-   url: "https://<compte>.github.io"
-   ```
 
 Le site est en ligne quelques minutes plus tard, à l'adresse
-`https://<compte>.github.io/portfolio/`. Chaque modification poussée sur
-`main` est publiée automatiquement.
+<https://benoitmarie09.github.io/ColineLamy/>. Chaque modification
+poussée sur `main` est publiée automatiquement.
+
+Si le dépôt change de nom, mettre à jour `baseurl` dans `_config.yml`
+(`/NouveauNom`), et `url` si le compte change.
 
 ### Aperçu des liens (LinkedIn, e-mail, messageries)
 
@@ -39,9 +38,8 @@ affichent un aperçu : image, titre et description.
   *Réglages du site → Image d'aperçu des liens* (PNG ou JPEG de
   1200 × 630 px).
 
-L'aperçu ne fonctionne qu'une fois `COMPTE` remplacé dans
-`_config.yml` (étape 4 ci-dessus) : l'adresse de l'image doit être
-complète. LinkedIn garde les aperçus en mémoire quelques jours ; après
+L'aperçu ne fonctionne qu'une fois le site en ligne : l'adresse de
+l'image doit être complète. LinkedIn garde les aperçus en mémoire quelques jours ; après
 une modification, l'outil <https://www.linkedin.com/post-inspector/>
 permet de forcer la mise à jour.
 
@@ -68,7 +66,7 @@ reconnaissable jusque dans l'onglet.
 ## 2. Connecter Pages CMS
 
 1. Aller sur <https://app.pagescms.org> et se connecter avec GitHub.
-2. Autoriser l'accès au dépôt `portfolio`, puis le sélectionner.
+2. Autoriser l'accès au dépôt `ColineLamy`, puis le sélectionner.
 3. Le menu affiche deux entrées :
    - **Travaux** : la liste des œuvres ;
    - **Réglages du site** : nom, logo, phrase de positionnement
@@ -172,7 +170,7 @@ proportions.
 
 Ouvrir un travail sur le site, puis copier l'adresse affichée dans le
 navigateur. Elle se termine par le nom du travail, par exemple
-`…/portfolio/illustration/#le-petit-renard`. Cette adresse ouvre
+`…/ColineLamy/illustration/#le-petit-renard`. Cette adresse ouvre
 directement le travail dans la visionneuse.
 
 Si le titre d'un travail est modifié dans Pages CMS, le nom du fichier ne
@@ -257,7 +255,7 @@ Lancer le serveur depuis ce dossier :
 scripts/serve.sh
 ```
 
-Le site s'affiche à l'adresse <http://localhost:4000/portfolio/> et se met à
+Le site s'affiche à l'adresse <http://localhost:4000/ColineLamy/> et se met à
 jour à chaque modification.
 
 Pour lancer les tests (Node.js requis) :
