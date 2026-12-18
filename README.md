@@ -160,18 +160,19 @@ un seul fichier : `assets/css/theme.css`.
 
 | Variable | Rôle |
 |---|---|
-| `--couleur-fond` | Fond des pages (aubergine sombre) |
+| `--couleur-fond` | Fond des pages (anthracite) |
 | `--couleur-surface` | Fond des cartes, de la visionneuse |
 | `--couleur-texte` | Texte principal (clair) |
 | `--couleur-texte-doux` | Texte secondaire (phrases, informations) |
-| `--couleur-primaire` | Violet : titres, boutons, liens |
-| `--couleur-secondaire` | Vert : carte Illustration, réseaux, survol des boutons |
+| `--couleur-primaire` | Violet : boutons, liens, carte Dessin |
+| `--couleur-secondaire` | Vert : carte Illustration |
 | `--couleur-accent` | Orange : carte Communication, pastille « N images » |
 | `--couleur-sur-couleur` | Texte posé sur le violet, le vert ou l'orange |
 | `--rayon` | Arrondi des grandes cartes |
 | `--rayon-petit` | Arrondi des images |
 | `--rayon-pilule` | Arrondi des boutons et pastilles (`999px` = bords entièrement ronds) |
-| `--ombre` | Ombre portée des cartes |
+| `--ombre` | Contour léger des cartes |
+| `--couleur-trait` | Contour au survol, bordure des liens réseaux |
 | `--police-titres` | Police des titres |
 | `--police-texte` | Police du texte |
 | `--largeur-max` | Largeur maximale du contenu |
