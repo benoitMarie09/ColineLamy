@@ -1,0 +1,19 @@
+---
+layout: defaut
+---
+{% assign categorie = site.data.site.categories[page.categorie] %}
+<section class="categorie">
+  <h1 class="categorie__titre">{{ categorie.titre }}</h1>
+  <p class="categorie__phrase">{{ categorie.phrase }}</p>
+</section>
+
+{% assign travaux = site.travaux | where: "categorie", page.categorie | sort: "ordre", "last" %}
+{% if travaux.size == 0 %}
+  <p class="vide">Travaux à venir.</p>
+{% else %}
+  <div class="grille">
+    {% for travail in travaux %}
+      {% include travail.html travail=travail %}
+    {% endfor %}
+  </div>
+{% endif %}
