@@ -1,0 +1,179 @@
+# Portfolio
+
+Site portfolio en trois catégories (Dessin, Illustration, Communication),
+publié avec GitHub Pages et modifiable avec Pages CMS.
+
+## 1. Publier le site sur GitHub Pages
+
+1. Sur GitHub, créer un dépôt **public** nommé `portfolio`. Un dépôt privé
+   ne peut pas être publié gratuitement.
+2. Pousser ce dossier dans le dépôt :
+
+   ```bash
+   git remote add origin git@github.com:<compte>/portfolio.git
+   git push -u origin main
+   ```
+
+3. Dans le dépôt GitHub, ouvrir **Settings → Pages** :
+   - Source : *Deploy from a branch* ;
+   - Branche : `main`, dossier `/ (root)`.
+4. Dans `_config.yml`, remplacer `COMPTE` par le nom du compte GitHub :
+
+   ```yaml
+   url: "https://<compte>.github.io"
+   ```
+
+Le site est en ligne quelques minutes plus tard, à l'adresse
+`https://<compte>.github.io/portfolio/`. Chaque modification poussée sur
+`main` est publiée automatiquement.
+
+## 2. Connecter Pages CMS
+
+1. Aller sur <https://app.pagescms.org> et se connecter avec GitHub.
+2. Autoriser l'accès au dépôt `portfolio`, puis le sélectionner.
+3. Le menu affiche deux entrées :
+   - **Travaux** : la liste des œuvres ;
+   - **Réglages du site** : nom, accroche, catégories de l'accueil,
+     présentation, photo, CV, e-mail, réseaux.
+
+Chaque enregistrement dans Pages CMS crée un commit sur GitHub. Le site
+est republié automatiquement.
+
+## 3. Gérer les travaux
+
+### Ajouter un travail
+
+Dans **Travaux**, créer une nouvelle entrée et remplir les champs :
+
+| Champ | Obligatoire | Remarque |
+|---|---|---|
+| Titre | oui | Sert aussi à créer le lien direct vers le travail |
+| Catégorie | oui | Dessin, Illustration ou Communication |
+| Images | oui | Une ou plusieurs. La première sert de vignette |
+| Description | non | Les retours à la ligne sont conservés |
+| Année, Technique, Format, Client | non | Affichés sous le titre, séparés par « · » |
+| Ordre d'affichage | non | Voir ci-dessous |
+
+### Réordonner
+
+Dans chaque catégorie, les travaux sont triés par **Ordre d'affichage**,
+du plus petit nombre au plus grand. Les travaux sans ordre apparaissent
+en dernier.
+
+Conseil : numéroter de 10 en 10 (10, 20, 30…). On peut ainsi insérer un
+travail entre deux autres sans tout renuméroter.
+
+### Modifier ou supprimer un travail
+
+Ouvrir le travail dans **Travaux** pour le modifier. La suppression se fait
+depuis la liste des travaux.
+
+Les images envoyées restent dans le dossier `images/` après la
+suppression d'un travail. On peut les supprimer depuis la bibliothèque
+de médias de Pages CMS.
+
+## 4. Retirer le contenu d'exemple
+
+Le site est livré avec du contenu factice, pour voir le rendu.
+
+1. Dans **Travaux**, supprimer les travaux dont le titre commence par
+   « Exemple — ».
+2. Dans **Réglages du site**, remplacer :
+   - le nom, l'accroche, la présentation, l'e-mail et les réseaux ;
+   - les images de couverture des trois catégories.
+3. Dans la bibliothèque de médias, supprimer le dossier `exemples`. Faire cette étape
+   **après** avoir remplacé les couvertures, sinon l'accueil n'aurait plus
+   d'images.
+
+## 5. Préparer les images
+
+GitHub Pages ne redimensionne pas les images. Pour un site rapide :
+
+- largeur : **2000 px au maximum** (1600 px suffisent en général) ;
+- format : **JPEG qualité 80 %** ou **WebP** ;
+- poids : **500 Ko au maximum** par image ;
+- nom de fichier : sans espace ni accent (`affiche-festival-2025.jpg`).
+
+Les images ne sont jamais recadrées sur le site : chaque œuvre garde ses
+proportions.
+
+## 6. Partager un travail
+
+Ouvrir un travail sur le site, puis copier l'adresse affichée dans le
+navigateur. Elle se termine par le nom du travail, par exemple
+`…/portfolio/illustration/#le-petit-renard`. Cette adresse ouvre
+directement le travail dans la visionneuse.
+
+Si le titre d'un travail est modifié dans Pages CMS, le nom du fichier ne
+change pas. Le lien partagé reste donc valide.
+
+## 7. Modifier le thème
+
+Toute l'apparence (couleurs, arrondis, ombres, polices) est réglée dans
+un seul fichier : `assets/css/theme.css`.
+
+| Variable | Rôle |
+|---|---|
+| `--couleur-fond` | Fond des pages |
+| `--couleur-surface` | Fond des cartes, de la visionneuse |
+| `--couleur-texte` | Texte principal |
+| `--couleur-texte-doux` | Texte secondaire (phrases, informations) |
+| `--couleur-primaire` | Violet : titres, boutons, liens |
+| `--couleur-secondaire` | Vert : carte Illustration, réseaux, survol des boutons |
+| `--couleur-accent` | Orange : carte Communication, pastille « N images » |
+| `--rayon` | Arrondi des grandes cartes |
+| `--rayon-petit` | Arrondi des images |
+| `--ombre` | Ombre portée des cartes |
+| `--police-titres` | Police des titres |
+| `--police-texte` | Police du texte |
+| `--largeur-max` | Largeur maximale du contenu |
+| `--espace` | Espacement de base |
+
+Une couleur s'écrit au format hexadécimal, par exemple `#8b6fc6`.
+
+Le fichier se modifie directement sur GitHub : ouvrir le fichier, cliquer
+sur le crayon, puis **Commit changes**.
+
+### Ajouter une police
+
+Par défaut, le site utilise une police arrondie du système. Pour en
+utiliser une autre, par exemple Nunito, téléchargée en `.woff2` depuis
+<https://fonts.google.com> :
+
+1. Placer le fichier dans `assets/fonts/`, par exemple
+   `assets/fonts/nunito.woff2`.
+2. Ajouter en haut de `assets/css/theme.css` :
+
+   ```css
+   @font-face {
+     font-family: "Nunito";
+     src: url("../fonts/nunito.woff2") format("woff2");
+     font-weight: 200 1000;
+     font-display: swap;
+   }
+   ```
+
+3. Mettre `"Nunito"` en premier dans `--police-titres` et `--police-texte`.
+
+## 8. Prévisualiser en local (facultatif)
+
+Il faut Ruby et Bundler :
+
+```bash
+sudo apt install ruby-full ruby-bundler build-essential
+```
+
+Lancer le serveur depuis ce dossier :
+
+```bash
+scripts/serve.sh
+```
+
+Le site s'affiche à l'adresse <http://localhost:4000/portfolio/> et se met à
+jour à chaque modification.
+
+Pour lancer les tests (Node.js requis) :
+
+```bash
+npm test
+```
