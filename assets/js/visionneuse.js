@@ -6,6 +6,7 @@ const boutonSuiv = dialog.querySelector('.visionneuse__suiv');
 
 let images = [];
 let index = 0;
+let ouvertDepuisLaPage = false;
 
 const afficher = i => {
   index = (i + images.length) % images.length;
@@ -30,9 +31,19 @@ const synchroniser = () => {
 };
 
 const fermer = () => {
+  if (ouvertDepuisLaPage) {
+    history.back();
+    return;
+  }
   history.replaceState(null, '', location.pathname + location.search);
   dialog.close();
 };
+
+dialog.addEventListener('close', () => { ouvertDepuisLaPage = false; });
+
+document.querySelectorAll('.travail__lien').forEach(lien => {
+  lien.addEventListener('click', () => { ouvertDepuisLaPage = true; });
+});
 
 dialog.querySelector('.visionneuse__fermer').addEventListener('click', fermer);
 boutonPrec.addEventListener('click', () => afficher(index - 1));
@@ -44,7 +55,11 @@ dialog.addEventListener('cancel', event => {
 });
 
 dialog.addEventListener('click', event => {
-  if (event.target === dialog) fermer();
+  if (event.target !== dialog) return;
+  const cadre = dialog.getBoundingClientRect();
+  const dedans = event.clientX >= cadre.left && event.clientX <= cadre.right
+    && event.clientY >= cadre.top && event.clientY <= cadre.bottom;
+  if (!dedans) fermer();
 });
 
 dialog.addEventListener('keydown', event => {
