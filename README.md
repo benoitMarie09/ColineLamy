@@ -47,10 +47,11 @@ permet de forcer la mise à jour.
 
 ### Icône d'onglet
 
-L'icône affichée dans l'onglet du navigateur est `favicon.svg`, à la
+L'icône affichée dans l'onglet du navigateur est `favicon.svg` (et
+`favicon-32.png` pour les navigateurs qui ne lisent pas le SVG), à la
 racine du projet. `apple-touch-icon.png` (180 × 180 px) sert quand le
 site est ajouté à l'écran d'accueil d'un téléphone. Pour les changer,
-remplacer ces deux fichiers sur GitHub en gardant les mêmes noms.
+remplacer ces trois fichiers sur GitHub en gardant les mêmes noms.
 
 ## 2. Connecter Pages CMS
 
