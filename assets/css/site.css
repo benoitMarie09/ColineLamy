@@ -439,6 +439,22 @@ img {
   max-width: 75ch;
 }
 
+.accueil__disponibilite {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0.75rem 0 0;
+  color: var(--couleur-texte);
+}
+
+.accueil__disponibilite::before {
+  content: "";
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: var(--rayon-pilule);
+  background: var(--couleur-secondaire);
+}
+
 .accueil__actions {
   display: flex;
   flex-wrap: wrap;

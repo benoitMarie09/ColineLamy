@@ -5,6 +5,7 @@ layout: defaut
 <section class="accueil">
   <h1 class="accueil__nom">{{ site_data.nom | escape }}</h1>
   <p class="accueil__accroche">{{ site_data.accroche | escape }}</p>
+  {% if site_data.disponibilite and site_data.disponibilite != "" %}<p class="accueil__disponibilite">{{ site_data.disponibilite | escape }}</p>{% endif %}
   <div class="accueil__actions">
     <a class="bouton" href="{{ '/contact/' | relative_url }}">Me contacter</a>
     {% if site_data.cv and site_data.cv != "" %}

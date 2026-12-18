@@ -24,3 +24,8 @@ test('accueil propose de contacter, sans bouton CV si aucun CV n’est fourni', 
   assert.match(actions, /<a class="bouton" href="\/portfolio\/contact\/">Me contacter<\/a>/);
   assert.doesNotMatch(actions, /CV/);
 });
+
+test('accueil indique la disponibilité sous l’accroche', () => {
+  const html = lire('index.html');
+  assert.match(html, /<\/p>\s*<p class="accueil__disponibilite">En recherche d’alternance en communication \(exemple\)<\/p>\s*<div class="accueil__actions">/);
+});

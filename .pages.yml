@@ -88,6 +88,10 @@ content:
       - name: accroche
         label: Phrase d'accroche
         type: string
+      - name: disponibilite
+        label: Disponibilité
+        description: "Ce que vous recherchez et à partir de quand, par exemple : En recherche d’alternance en communication dès septembre 2027. Laisser vide pour ne rien afficher."
+        type: string
       - name: categories
         label: Catégories de l'accueil
         type: object
