@@ -140,6 +140,12 @@ content:
       - name: presentation
         label: Présentation (page À propos)
         type: text
+      - name: image_partage
+        label: Image d'aperçu des liens (LinkedIn…)
+        description: PNG ou JPEG de 1200 × 630 px. Affichée quand un lien vers le site est partagé.
+        type: image
+        options:
+          extensions: [png, jpg, jpeg]
       - name: photo
         label: Photo
         type: image

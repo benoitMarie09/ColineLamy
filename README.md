@@ -27,6 +27,31 @@ Le site est en ligne quelques minutes plus tard, à l'adresse
 `https://<compte>.github.io/portfolio/`. Chaque modification poussée sur
 `main` est publiée automatiquement.
 
+### Aperçu des liens (LinkedIn, e-mail, messageries)
+
+Quand un lien vers le site est partagé, LinkedIn et les messageries
+affichent un aperçu : image, titre et description.
+
+- **Titre** : le nom (et le nom de la page, par exemple « Dessin · … »).
+- **Description** : la phrase d'accroche, ou la phrase courte de la
+  catégorie.
+- **Image** : `images/partage.png` par défaut. Elle se remplace dans
+  *Réglages du site → Image d'aperçu des liens* (PNG ou JPEG de
+  1200 × 630 px).
+
+L'aperçu ne fonctionne qu'une fois `COMPTE` remplacé dans
+`_config.yml` (étape 4 ci-dessus) : l'adresse de l'image doit être
+complète. LinkedIn garde les aperçus en mémoire quelques jours ; après
+une modification, l'outil <https://www.linkedin.com/post-inspector/>
+permet de forcer la mise à jour.
+
+### Icône d'onglet
+
+L'icône affichée dans l'onglet du navigateur est `favicon.svg`, à la
+racine du projet. `apple-touch-icon.png` (180 × 180 px) sert quand le
+site est ajouté à l'écran d'accueil d'un téléphone. Pour les changer,
+remplacer ces deux fichiers sur GitHub en gardant les mêmes noms.
+
 ## 2. Connecter Pages CMS
 
 1. Aller sur <https://app.pagescms.org> et se connecter avec GitHub.

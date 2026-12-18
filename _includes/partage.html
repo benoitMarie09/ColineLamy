@@ -1,0 +1,15 @@
+{% assign site_data = site.data.site %}
+{% assign description = site_data.accroche %}
+{% if page.categorie %}{% assign description = site_data.categories[page.categorie].phrase %}{% endif %}
+{% assign image_partage = site_data.image_partage | default: "/images/partage.png" %}
+<meta name="description" content="{{ description | escape }}">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="{{ site_data.nom | escape }}">
+<meta property="og:title" content="{% if titre_page %}{{ titre_page | escape }} · {% endif %}{{ site_data.nom | escape }}">
+<meta property="og:description" content="{{ description | escape }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:image" content="{{ image_partage | absolute_url }}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="{{ '/favicon.svg' | relative_url }}" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{ '/apple-touch-icon.png' | relative_url }}">
