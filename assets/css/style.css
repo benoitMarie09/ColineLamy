@@ -329,3 +329,66 @@ img {
   margin: 0.5rem auto 0;
   max-width: 60ch;
 }
+
+.bouton {
+  display: inline-block;
+  padding: 0.7rem 1.5rem;
+  border-radius: 999px;
+  background: var(--couleur-primaire);
+  color: var(--couleur-surface);
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.bouton:hover {
+  background: var(--couleur-secondaire);
+}
+
+.a-propos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: calc(var(--espace) * 2);
+  align-items: flex-start;
+  padding-block: var(--espace) calc(var(--espace) * 2);
+}
+
+.a-propos__photo {
+  width: min(100%, 320px);
+  border-radius: var(--rayon);
+  box-shadow: var(--ombre);
+}
+
+.a-propos__texte {
+  flex: 1 1 320px;
+  max-width: 65ch;
+}
+
+.contact {
+  text-align: center;
+  padding-block: var(--espace) calc(var(--espace) * 2);
+}
+
+.reseaux {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin: calc(var(--espace) * 1.5) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.reseau {
+  display: inline-block;
+  padding: 0.5rem 1.2rem;
+  border: 2px solid var(--couleur-secondaire);
+  border-radius: 999px;
+  color: var(--couleur-texte);
+  text-decoration: none;
+}
+
+.reseau:hover {
+  background: var(--couleur-secondaire);
+  color: var(--couleur-surface);
+}

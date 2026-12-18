@@ -1,0 +1,17 @@
+---
+layout: defaut
+title: Contact
+permalink: /contact/
+---
+{% assign site_data = site.data.site %}
+<section class="contact">
+  <h1>Contact</h1>
+  <a class="bouton" href="mailto:{{ site_data.email }}">{{ site_data.email }}</a>
+  {% if site_data.reseaux.size > 0 %}
+    <ul class="reseaux">
+      {% for reseau in site_data.reseaux %}
+        <li><a class="reseau" href="{{ reseau.url }}" rel="noopener">{{ reseau.libelle }}</a></li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+</section>
