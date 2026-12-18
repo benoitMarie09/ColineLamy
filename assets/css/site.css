@@ -392,3 +392,22 @@ img {
   background: var(--couleur-secondaire);
   color: var(--couleur-surface);
 }
+
+@media (max-width: 700px) {
+  .visionneuse {
+    padding: 0.75rem;
+  }
+
+  .visionneuse[open] {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+      "fermer fermer"
+      "scene scene"
+      "prec suiv"
+      "infos infos";
+  }
+
+  .visionneuse__suiv {
+    justify-self: end;
+  }
+}
