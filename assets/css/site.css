@@ -45,7 +45,7 @@ img {
 }
 
 .entete {
-  padding-block: var(--espace);
+  padding-block: 1rem;
 }
 
 .entete__contenu {
@@ -467,7 +467,7 @@ img {
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem;
-  margin-top: var(--espace);
+  margin-top: 1rem;
 }
 
 .bouton--contour {
