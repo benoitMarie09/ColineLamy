@@ -232,7 +232,7 @@ img {
 }
 
 .phares {
-  padding-block: calc(var(--espace) * 2) var(--espace);
+  padding-block: calc(var(--espace) * 1.5) var(--espace);
 }
 
 .phares__titre {
